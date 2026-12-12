@@ -1,0 +1,815 @@
+{
+  "payload_sha256": "b0ac60a64e8c8fe7c2296b376003d754b89c961c2560921594ef3aa480227dbc",
+  "payload": {
+    "schema_version": 1,
+    "purpose": "frozen_held_out_test_evaluation",
+    "calibration_identity": {
+      "experiment_id": "rsna-acr-001",
+      "partition": "calibration",
+      "split_manifest_sha256": "39bc1a7aa1e5e52e059004249223e8ff048fe5a0c3196a3a83860c1802fdd0bf",
+      "source_train_csv_sha256": "76560ca31dd33ec00148ae3c879813bf6356a808b7580324f6b7ccd660e083f0",
+      "cache_policy_sha256": "7e43471da6fe1c182196f05f5c44d30362af7f8c5e3b9363dab617bc23d2a349",
+      "archive_format": "calibration-zip-v1"
+    },
+    "held_out_partition": "test",
+    "source_sha256": {
+      "inference_report": "1df3f6bc6869c6bf802359af975ae19309d21ab49d6e0614de57b0699e7a8b7d",
+      "section18_report": "0c9e19c966154486c1b756cb7c9f3672ebdc26cff4be70eea9001a57cead3072",
+      "section19_report": "b77024f1db759a844e3b7d0abbff11e5516c2c46dd93e389366bc923c478f297",
+      "calibration_predictions": "04c307c938de85b51481305849fda45abe89fc3571ce2aceedd603abd7df220a",
+      "calibration_cohort_lock": "794840f151db441f195d209ae69dc79e9321e769955305b45ce7a94443d118b6"
+    },
+    "axes": [
+      "series",
+      "model",
+      "fold",
+      "label"
+    ],
+    "labels": [
+      "Left Infraclinoid Internal Carotid Artery",
+      "Right Infraclinoid Internal Carotid Artery",
+      "Left Supraclinoid Internal Carotid Artery",
+      "Right Supraclinoid Internal Carotid Artery",
+      "Left Middle Cerebral Artery",
+      "Right Middle Cerebral Artery",
+      "Anterior Communicating Artery",
+      "Left Anterior Cerebral Artery",
+      "Right Anterior Cerebral Artery",
+      "Left Posterior Communicating Artery",
+      "Right Posterior Communicating Artery",
+      "Basilar Tip",
+      "Other Posterior Circulation",
+      "Aneurysm Present"
+    ],
+    "folds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "models": [
+      "volumetric_transformer",
+      "volumetric_cnn"
+    ],
+    "primary_model": "volumetric_transformer",
+    "primary_label": "Aneurysm Present",
+    "checkpoints": [
+      {
+        "bytes": 1210989,
+        "epoch": 1,
+        "filename": "volumetric_transformer_fold1_epoch1_checkpoint.pt",
+        "fold": 1,
+        "model": "volumetric_transformer",
+        "sha256": "ccae36652d76097ec1c4c7e42c4e842dfc72bf718c4d0598e2187775e39122a5"
+      },
+      {
+        "bytes": 1211309,
+        "epoch": 1,
+        "filename": "volumetric_transformer_fold2_epoch1_checkpoint.pt",
+        "fold": 2,
+        "model": "volumetric_transformer",
+        "sha256": "41ac0521dd53625688ecff45e9fc8ddbecb6dffbdd8097c01354b39fea5984a5"
+      },
+      {
+        "bytes": 1211501,
+        "epoch": 3,
+        "filename": "volumetric_transformer_fold3_epoch3_checkpoint.pt",
+        "fold": 3,
+        "model": "volumetric_transformer",
+        "sha256": "0a3d06bf36e05389abb0fa517bcc16be41016a65914ba36e2465f28c6b98dc01"
+      },
+      {
+        "bytes": 1211309,
+        "epoch": 3,
+        "filename": "volumetric_transformer_fold4_epoch3_checkpoint.pt",
+        "fold": 4,
+        "model": "volumetric_transformer",
+        "sha256": "81c6a8d6088b405c94a218cfc1fb0157e11bcfadba289ce4effea97de6324ab8"
+      },
+      {
+        "bytes": 1211437,
+        "epoch": 3,
+        "filename": "volumetric_transformer_fold5_epoch3_checkpoint.pt",
+        "fold": 5,
+        "model": "volumetric_transformer",
+        "sha256": "5c608bd6c32bd60c2c653a12d84c76205f6ca15838b5366e2402dda4c5ebd364"
+      },
+      {
+        "bytes": 1810008,
+        "epoch": 1,
+        "filename": "volumetric_cnn_fold1_epoch1_checkpoint.pt",
+        "fold": 1,
+        "model": "volumetric_cnn",
+        "sha256": "1991f97962eeccf61ff8901bd86f7e83f577b59d80f79dce5f5c4a77fdbacf95"
+      },
+      {
+        "bytes": 1810392,
+        "epoch": 3,
+        "filename": "volumetric_cnn_fold2_epoch3_checkpoint.pt",
+        "fold": 2,
+        "model": "volumetric_cnn",
+        "sha256": "321906c2ab4438ee7db9f7d991f70a7b3b377bfaf6cf936e9dc935cf7a9e2bc1"
+      },
+      {
+        "bytes": 1810456,
+        "epoch": 2,
+        "filename": "volumetric_cnn_fold3_epoch2_checkpoint.pt",
+        "fold": 3,
+        "model": "volumetric_cnn",
+        "sha256": "a040b95d7d645df23da88cae70839d5291e85aa16d60a116ab05f5149976cb0b"
+      },
+      {
+        "bytes": 1810200,
+        "epoch": 1,
+        "filename": "volumetric_cnn_fold4_epoch1_checkpoint.pt",
+        "fold": 4,
+        "model": "volumetric_cnn",
+        "sha256": "49c8c778d06666395f25ac951cc8ddf58009f3164b9442e56667d5cb2ccde305"
+      },
+      {
+        "bytes": 1810328,
+        "epoch": 1,
+        "filename": "volumetric_cnn_fold5_epoch1_checkpoint.pt",
+        "fold": 5,
+        "model": "volumetric_cnn",
+        "sha256": "df193c74eca5a392a274963b2792eb6b458f8a1f49e25815b546f9aacc2ce01f"
+      }
+    ],
+    "preprocessing": {
+      "cache_policy_sha256": "7e43471da6fe1c182196f05f5c44d30362af7f8c5e3b9363dab617bc23d2a349",
+      "recovery": "apply_the_same_development_and_calibration_geometry_QC_and_recovery_rules",
+      "cohort_accounting": "report_all_locked_test_series_and_exclusions_by_reason_and_modality"
+    },
+    "calibration_protocol": {
+      "aggregation": "equal_weight_mean_of_five_fold_logits_then_sigmoid",
+      "targets": {
+        "aneurysm_present": 0.8,
+        "anatomical_micro": 0.8
+      },
+      "absolute_sensitivity_tolerance": 0.02,
+      "minimum_positives": 5,
+      "minimum_negatives": 5,
+      "alphas": [
+        -3.0,
+        -2.95,
+        -2.9,
+        -2.85,
+        -2.8,
+        -2.75,
+        -2.7,
+        -2.65,
+        -2.6,
+        -2.55,
+        -2.5,
+        -2.45,
+        -2.4,
+        -2.35,
+        -2.3,
+        -2.25,
+        -2.2,
+        -2.15,
+        -2.1,
+        -2.05,
+        -2.0,
+        -1.95,
+        -1.9,
+        -1.85,
+        -1.8,
+        -1.75,
+        -1.7,
+        -1.65,
+        -1.6,
+        -1.55,
+        -1.5,
+        -1.45,
+        -1.4,
+        -1.35,
+        -1.3,
+        -1.25,
+        -1.2,
+        -1.15,
+        -1.1,
+        -1.05,
+        -1.0,
+        -0.95,
+        -0.9,
+        -0.85,
+        -0.8,
+        -0.75,
+        -0.7,
+        -0.65,
+        -0.6,
+        -0.55,
+        -0.5,
+        -0.45,
+        -0.4,
+        -0.35,
+        -0.3,
+        -0.25,
+        -0.2,
+        -0.15,
+        -0.1,
+        -0.05,
+        0.0,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95,
+        1.0,
+        1.05,
+        1.1,
+        1.15,
+        1.2,
+        1.25,
+        1.3,
+        1.35,
+        1.4,
+        1.45,
+        1.5,
+        1.55,
+        1.6,
+        1.65,
+        1.7,
+        1.75,
+        1.8,
+        1.85,
+        1.9,
+        1.95,
+        2.0,
+        2.05,
+        2.1,
+        2.15,
+        2.2,
+        2.25,
+        2.3,
+        2.35,
+        2.4,
+        2.45,
+        2.5,
+        2.55,
+        2.6,
+        2.65,
+        2.7,
+        2.75,
+        2.8,
+        2.85,
+        2.9,
+        2.95,
+        3.0
+      ],
+      "floors": [
+        0.01,
+        0.1
+      ],
+      "ceiling": 0.8,
+      "decision_rule": "score_greater_than_or_equal_to_threshold",
+      "acr_selection": "nearest_target_then_fewer_fp_then_smaller_absolute_alpha_then_lower_alpha",
+      "global_selection": "within_target_band_and_acr_tolerance_then_nearest_acr_sensitivity_then_fewer_fp_then_higher_threshold",
+      "temperature_scaling": "none"
+    },
+    "temperatures": {
+      "volumetric_transformer": 0.7755409878229005,
+      "volumetric_cnn": 0.5436774524501274
+    },
+    "operating_points": [
+      {
+        "model": "volumetric_cnn",
+        "scope": "anatomical_micro",
+        "floor": 0.01,
+        "target": 0.8,
+        "labels": [
+          "Left Infraclinoid Internal Carotid Artery",
+          "Right Infraclinoid Internal Carotid Artery",
+          "Left Supraclinoid Internal Carotid Artery",
+          "Right Supraclinoid Internal Carotid Artery",
+          "Left Middle Cerebral Artery",
+          "Right Middle Cerebral Artery",
+          "Anterior Communicating Artery",
+          "Left Anterior Cerebral Artery",
+          "Right Anterior Cerebral Artery",
+          "Left Posterior Communicating Artery",
+          "Right Posterior Communicating Artery",
+          "Basilar Tip",
+          "Other Posterior Circulation"
+        ],
+        "methods": {
+          "global_threshold": {
+            "threshold": 0.44202159866626034,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.79375,
+            "calibration_fp_per_series": 8.112480739599384
+          },
+          "acr": {
+            "thresholds": [
+              0.49137361554739334,
+              0.41777293477934896,
+              0.44173121487931005,
+              0.4733821034764208,
+              0.48398241649336254,
+              0.4397399132545241,
+              0.4391305346597666,
+              0.27179231981918067,
+              0.4132689605225666,
+              0.34307402880859134,
+              0.42298154533380006,
+              0.4408603305197315,
+              0.3940142778076199
+            ],
+            "alpha": -0.8,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.79375,
+            "calibration_fp_per_series": 8.654853620955317
+          },
+          "temperature_global_threshold": {
+            "threshold": 0.3985164272867762,
+            "temperature": 0.5436774524501274,
+            "calibration_sensitivity": 0.7875,
+            "calibration_fp_per_series": 7.9768875192604005
+          },
+          "temperature_acr": {
+            "thresholds": [
+              0.4841397842911778,
+              0.3536449895717365,
+              0.3954025209748793,
+              0.4511631778884887,
+              0.47056550401711805,
+              0.3906995439654331,
+              0.3895779796938203,
+              0.14956689636604503,
+              0.34571287745757134,
+              0.23693504930502357,
+              0.3614129685459225,
+              0.39336488157506133,
+              0.31278464294711805
+            ],
+            "alpha": -0.8,
+            "temperature": 0.5436774524501274,
+            "calibration_sensitivity": 0.7875,
+            "calibration_fp_per_series": 8.568567026194145
+          }
+        }
+      },
+      {
+        "model": "volumetric_cnn",
+        "scope": "anatomical_micro",
+        "floor": 0.1,
+        "target": 0.8,
+        "labels": [
+          "Left Infraclinoid Internal Carotid Artery",
+          "Right Infraclinoid Internal Carotid Artery",
+          "Left Supraclinoid Internal Carotid Artery",
+          "Right Supraclinoid Internal Carotid Artery",
+          "Left Middle Cerebral Artery",
+          "Right Middle Cerebral Artery",
+          "Anterior Communicating Artery",
+          "Left Anterior Cerebral Artery",
+          "Right Anterior Cerebral Artery",
+          "Left Posterior Communicating Artery",
+          "Right Posterior Communicating Artery",
+          "Basilar Tip",
+          "Other Posterior Circulation"
+        ],
+        "methods": {
+          "global_threshold": {
+            "threshold": 0.44202159866626034,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.79375,
+            "calibration_fp_per_series": 8.112480739599384
+          },
+          "acr": {
+            "thresholds": [
+              0.49137361554739334,
+              0.41777293477934896,
+              0.44173121487931005,
+              0.4733821034764208,
+              0.48398241649336254,
+              0.4397399132545241,
+              0.4391305346597666,
+              0.27179231981918067,
+              0.4132689605225666,
+              0.34307402880859134,
+              0.42298154533380006,
+              0.4408603305197315,
+              0.3940142778076199
+            ],
+            "alpha": -0.8,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.79375,
+            "calibration_fp_per_series": 8.654853620955317
+          },
+          "temperature_global_threshold": {
+            "threshold": 0.3985164272867762,
+            "temperature": 0.5436774524501274,
+            "calibration_sensitivity": 0.7875,
+            "calibration_fp_per_series": 7.9768875192604005
+          },
+          "temperature_acr": {
+            "thresholds": [
+              0.4841397842911778,
+              0.3536449895717365,
+              0.3954025209748793,
+              0.4511631778884887,
+              0.47056550401711805,
+              0.3906995439654331,
+              0.3895779796938203,
+              0.14956689636604503,
+              0.34571287745757134,
+              0.23693504930502357,
+              0.3614129685459225,
+              0.39336488157506133,
+              0.31278464294711805
+            ],
+            "alpha": -0.8,
+            "temperature": 0.5436774524501274,
+            "calibration_sensitivity": 0.7875,
+            "calibration_fp_per_series": 8.568567026194145
+          }
+        }
+      },
+      {
+        "model": "volumetric_cnn",
+        "scope": "aneurysm_present",
+        "floor": 0.01,
+        "target": 0.8,
+        "labels": [
+          "Aneurysm Present"
+        ],
+        "methods": {
+          "global_threshold": {
+            "threshold": 0.41449198527848424,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.8014440433212996,
+            "calibration_fp_per_series": 0.38366718027734975
+          },
+          "acr": {
+            "thresholds": [
+              0.4144693628994751
+            ],
+            "alpha": -0.8,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.8014440433212996,
+            "calibration_fp_per_series": 0.38366718027734975
+          },
+          "temperature_global_threshold": {
+            "threshold": 0.3483867446591911,
+            "temperature": 0.5436774524501274,
+            "calibration_sensitivity": 0.7942238267148014,
+            "calibration_fp_per_series": 0.3790446841294299
+          },
+          "temperature_acr": {
+            "thresholds": [
+              0.34820466552422885
+            ],
+            "alpha": -0.8,
+            "temperature": 0.5436774524501274,
+            "calibration_sensitivity": 0.7942238267148014,
+            "calibration_fp_per_series": 0.3790446841294299
+          }
+        }
+      },
+      {
+        "model": "volumetric_cnn",
+        "scope": "aneurysm_present",
+        "floor": 0.1,
+        "target": 0.8,
+        "labels": [
+          "Aneurysm Present"
+        ],
+        "methods": {
+          "global_threshold": {
+            "threshold": 0.41449198527848424,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.8014440433212996,
+            "calibration_fp_per_series": 0.38366718027734975
+          },
+          "acr": {
+            "thresholds": [
+              0.4144693628994751
+            ],
+            "alpha": -0.8,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.8014440433212996,
+            "calibration_fp_per_series": 0.38366718027734975
+          },
+          "temperature_global_threshold": {
+            "threshold": 0.3483867446591911,
+            "temperature": 0.5436774524501274,
+            "calibration_sensitivity": 0.7942238267148014,
+            "calibration_fp_per_series": 0.3790446841294299
+          },
+          "temperature_acr": {
+            "thresholds": [
+              0.34820466552422885
+            ],
+            "alpha": -0.8,
+            "temperature": 0.5436774524501274,
+            "calibration_sensitivity": 0.7942238267148014,
+            "calibration_fp_per_series": 0.3790446841294299
+          }
+        }
+      },
+      {
+        "model": "volumetric_transformer",
+        "scope": "anatomical_micro",
+        "floor": 0.01,
+        "target": 0.8,
+        "labels": [
+          "Left Infraclinoid Internal Carotid Artery",
+          "Right Infraclinoid Internal Carotid Artery",
+          "Left Supraclinoid Internal Carotid Artery",
+          "Right Supraclinoid Internal Carotid Artery",
+          "Left Middle Cerebral Artery",
+          "Right Middle Cerebral Artery",
+          "Anterior Communicating Artery",
+          "Left Anterior Cerebral Artery",
+          "Right Anterior Cerebral Artery",
+          "Left Posterior Communicating Artery",
+          "Right Posterior Communicating Artery",
+          "Basilar Tip",
+          "Other Posterior Circulation"
+        ],
+        "methods": {
+          "global_threshold": {
+            "threshold": 0.4255271702701297,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.803125,
+            "calibration_fp_per_series": 7.802773497688752
+          },
+          "acr": {
+            "thresholds": [
+              0.46196915132923344,
+              0.3892322489706702,
+              0.45205285958976077,
+              0.4474841199228444,
+              0.4670519161844563,
+              0.40925872744267155,
+              0.4421745074970083,
+              0.40234864091959793,
+              0.4462913099878737,
+              0.36430283304222477,
+              0.41274775923053447,
+              0.39316173302320157,
+              0.4066245177065296
+            ],
+            "alpha": -0.55,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.803125,
+            "calibration_fp_per_series": 8.015408320493066
+          },
+          "temperature_global_threshold": {
+            "threshold": 0.40444291561589185,
+            "temperature": 0.7755409878229005,
+            "calibration_sensitivity": 0.803125,
+            "calibration_fp_per_series": 7.802773497688752
+          },
+          "temperature_acr": {
+            "thresholds": [
+              0.4518753702644704,
+              0.36042721443736636,
+              0.4385993821919488,
+              0.43328354337551755,
+              0.4577385902670743,
+              0.3853024085665237,
+              0.4264091896574929,
+              0.37666655006850214,
+              0.4316922791701545,
+              0.33062753749864554,
+              0.3894844079164493,
+              0.3653485115821118,
+              0.3815146566199863
+            ],
+            "alpha": -0.55,
+            "temperature": 0.7755409878229005,
+            "calibration_sensitivity": 0.803125,
+            "calibration_fp_per_series": 7.973805855161787
+          }
+        }
+      },
+      {
+        "model": "volumetric_transformer",
+        "scope": "anatomical_micro",
+        "floor": 0.1,
+        "target": 0.8,
+        "labels": [
+          "Left Infraclinoid Internal Carotid Artery",
+          "Right Infraclinoid Internal Carotid Artery",
+          "Left Supraclinoid Internal Carotid Artery",
+          "Right Supraclinoid Internal Carotid Artery",
+          "Left Middle Cerebral Artery",
+          "Right Middle Cerebral Artery",
+          "Anterior Communicating Artery",
+          "Left Anterior Cerebral Artery",
+          "Right Anterior Cerebral Artery",
+          "Left Posterior Communicating Artery",
+          "Right Posterior Communicating Artery",
+          "Basilar Tip",
+          "Other Posterior Circulation"
+        ],
+        "methods": {
+          "global_threshold": {
+            "threshold": 0.4255271702701297,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.803125,
+            "calibration_fp_per_series": 7.802773497688752
+          },
+          "acr": {
+            "thresholds": [
+              0.46196915132923344,
+              0.3892322489706702,
+              0.45205285958976077,
+              0.4474841199228444,
+              0.4670519161844563,
+              0.40925872744267155,
+              0.4421745074970083,
+              0.40234864091959793,
+              0.4462913099878737,
+              0.36430283304222477,
+              0.41274775923053447,
+              0.39316173302320157,
+              0.4066245177065296
+            ],
+            "alpha": -0.55,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.803125,
+            "calibration_fp_per_series": 8.015408320493066
+          },
+          "temperature_global_threshold": {
+            "threshold": 0.40444291561589185,
+            "temperature": 0.7755409878229005,
+            "calibration_sensitivity": 0.803125,
+            "calibration_fp_per_series": 7.802773497688752
+          },
+          "temperature_acr": {
+            "thresholds": [
+              0.4518753702644704,
+              0.36042721443736636,
+              0.4385993821919488,
+              0.43328354337551755,
+              0.4577385902670743,
+              0.3853024085665237,
+              0.4264091896574929,
+              0.37666655006850214,
+              0.4316922791701545,
+              0.33062753749864554,
+              0.3894844079164493,
+              0.3653485115821118,
+              0.3815146566199863
+            ],
+            "alpha": -0.55,
+            "temperature": 0.7755409878229005,
+            "calibration_sensitivity": 0.803125,
+            "calibration_fp_per_series": 7.973805855161787
+          }
+        }
+      },
+      {
+        "model": "volumetric_transformer",
+        "scope": "aneurysm_present",
+        "floor": 0.01,
+        "target": 0.8,
+        "labels": [
+          "Aneurysm Present"
+        ],
+        "methods": {
+          "global_threshold": {
+            "threshold": 0.4352934555516565,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.7978339350180506,
+            "calibration_fp_per_series": 0.362095531587057
+          },
+          "acr": {
+            "thresholds": [
+              0.4322473371381752
+            ],
+            "alpha": -0.6,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.7978339350180506,
+            "calibration_fp_per_series": 0.36517719568567025
+          },
+          "temperature_global_threshold": {
+            "threshold": 0.41687422172294714,
+            "temperature": 0.7755409878229005,
+            "calibration_sensitivity": 0.7978339350180506,
+            "calibration_fp_per_series": 0.362095531587057
+          },
+          "temperature_acr": {
+            "thresholds": [
+              0.4146164752564361
+            ],
+            "alpha": -0.6,
+            "temperature": 0.7755409878229005,
+            "calibration_sensitivity": 0.7978339350180506,
+            "calibration_fp_per_series": 0.362095531587057
+          }
+        }
+      },
+      {
+        "model": "volumetric_transformer",
+        "scope": "aneurysm_present",
+        "floor": 0.1,
+        "target": 0.8,
+        "labels": [
+          "Aneurysm Present"
+        ],
+        "methods": {
+          "global_threshold": {
+            "threshold": 0.4352934555516565,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.7978339350180506,
+            "calibration_fp_per_series": 0.362095531587057
+          },
+          "acr": {
+            "thresholds": [
+              0.4322473371381752
+            ],
+            "alpha": -0.6,
+            "temperature": 1.0,
+            "calibration_sensitivity": 0.7978339350180506,
+            "calibration_fp_per_series": 0.36517719568567025
+          },
+          "temperature_global_threshold": {
+            "threshold": 0.41687422172294714,
+            "temperature": 0.7755409878229005,
+            "calibration_sensitivity": 0.7978339350180506,
+            "calibration_fp_per_series": 0.362095531587057
+          },
+          "temperature_acr": {
+            "thresholds": [
+              0.4146164752564361
+            ],
+            "alpha": -0.6,
+            "temperature": 0.7755409878229005,
+            "calibration_sensitivity": 0.7978339350180506,
+            "calibration_fp_per_series": 0.362095531587057
+          }
+        }
+      }
+    ],
+    "test_reporting": {
+      "metrics": [
+        "tp",
+        "fp",
+        "fn",
+        "tn",
+        "sensitivity",
+        "fp_per_series"
+      ],
+      "report_by": [
+        "model",
+        "scope",
+        "floor",
+        "method",
+        "label",
+        "modality"
+      ],
+      "comparisons_candidate_minus_reference": [
+        [
+          "acr",
+          "global_threshold"
+        ],
+        [
+          "temperature_acr",
+          "temperature_global_threshold"
+        ],
+        [
+          "temperature_acr",
+          "acr"
+        ],
+        [
+          "temperature_global_threshold",
+          "global_threshold"
+        ]
+      ],
+      "match_rule": "both_sensitivities_within_target_band_and_pairwise_gap_within_tolerance",
+      "unmatched_rule": "report_attained_sensitivities_and_fp_per_series_without_a_matched_fp_claim",
+      "insufficient_label_support": "flag_metrics_below_minimum_support_and_keep_the_frozen_anatomical_label_set",
+      "fp_per_series_denominator": "number_of_eligible_test_series_in_the_evaluation_or_subgroup",
+      "uncertainty": {
+        "method": "paired_patient_group_bootstrap_percentile",
+        "group_column": "patient_key",
+        "replicates": 2000,
+        "seed": 42,
+        "interval_level": 0.95,
+        "resample": "same_patient_group_draw_for_all_methods_in_each_comparison",
+        "undefined_replicates": "omit_from_the_affected_metric_and_report_the_valid_count",
+        "missing_group_keys": "report_unavailable_grouped_intervals"
+      }
+    }
+  }
+}

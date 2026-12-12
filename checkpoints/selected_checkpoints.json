@@ -1,0 +1,86 @@
+{
+  "experiment_id": "rsna-acr-001",
+  "checkpoint_count": 10,
+  "checkpoints": [
+    {
+      "model": "volumetric_transformer",
+      "fold": 1,
+      "epoch": 1,
+      "filename": "volumetric_transformer_fold1_epoch1_checkpoint.pt",
+      "bytes": 1210989,
+      "sha256": "ccae36652d76097ec1c4c7e42c4e842dfc72bf718c4d0598e2187775e39122a5"
+    },
+    {
+      "model": "volumetric_transformer",
+      "fold": 2,
+      "epoch": 1,
+      "filename": "volumetric_transformer_fold2_epoch1_checkpoint.pt",
+      "bytes": 1211309,
+      "sha256": "41ac0521dd53625688ecff45e9fc8ddbecb6dffbdd8097c01354b39fea5984a5"
+    },
+    {
+      "model": "volumetric_transformer",
+      "fold": 3,
+      "epoch": 3,
+      "filename": "volumetric_transformer_fold3_epoch3_checkpoint.pt",
+      "bytes": 1211501,
+      "sha256": "0a3d06bf36e05389abb0fa517bcc16be41016a65914ba36e2465f28c6b98dc01"
+    },
+    {
+      "model": "volumetric_transformer",
+      "fold": 4,
+      "epoch": 3,
+      "filename": "volumetric_transformer_fold4_epoch3_checkpoint.pt",
+      "bytes": 1211309,
+      "sha256": "81c6a8d6088b405c94a218cfc1fb0157e11bcfadba289ce4effea97de6324ab8"
+    },
+    {
+      "model": "volumetric_transformer",
+      "fold": 5,
+      "epoch": 3,
+      "filename": "volumetric_transformer_fold5_epoch3_checkpoint.pt",
+      "bytes": 1211437,
+      "sha256": "5c608bd6c32bd60c2c653a12d84c76205f6ca15838b5366e2402dda4c5ebd364"
+    },
+    {
+      "model": "volumetric_cnn",
+      "fold": 1,
+      "epoch": 1,
+      "filename": "volumetric_cnn_fold1_epoch1_checkpoint.pt",
+      "bytes": 1810008,
+      "sha256": "1991f97962eeccf61ff8901bd86f7e83f577b59d80f79dce5f5c4a77fdbacf95"
+    },
+    {
+      "model": "volumetric_cnn",
+      "fold": 2,
+      "epoch": 3,
+      "filename": "volumetric_cnn_fold2_epoch3_checkpoint.pt",
+      "bytes": 1810392,
+      "sha256": "321906c2ab4438ee7db9f7d991f70a7b3b377bfaf6cf936e9dc935cf7a9e2bc1"
+    },
+    {
+      "model": "volumetric_cnn",
+      "fold": 3,
+      "epoch": 2,
+      "filename": "volumetric_cnn_fold3_epoch2_checkpoint.pt",
+      "bytes": 1810456,
+      "sha256": "a040b95d7d645df23da88cae70839d5291e85aa16d60a116ab05f5149976cb0b"
+    },
+    {
+      "model": "volumetric_cnn",
+      "fold": 4,
+      "epoch": 1,
+      "filename": "volumetric_cnn_fold4_epoch1_checkpoint.pt",
+      "bytes": 1810200,
+      "sha256": "49c8c778d06666395f25ac951cc8ddf58009f3164b9442e56667d5cb2ccde305"
+    },
+    {
+      "model": "volumetric_cnn",
+      "fold": 5,
+      "epoch": 1,
+      "filename": "volumetric_cnn_fold5_epoch1_checkpoint.pt",
+      "bytes": 1810328,
+      "sha256": "df193c74eca5a392a274963b2792eb6b458f8a1f49e25815b546f9aacc2ce01f"
+    }
+  ]
+}

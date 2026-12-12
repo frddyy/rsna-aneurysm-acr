@@ -1,0 +1,26 @@
+{
+  "locked_at_utc": "2026-11-22T14:45:10.337667+00:00",
+  "policy": {
+    "split_version": "observed-patient-grouped-v1",
+    "group_key": "patient_key",
+    "seed": 42,
+    "outer_weights": {
+      "development": 70,
+      "calibration": 15,
+      "test": 15
+    },
+    "development_folds": 5,
+    "primary_label": "Aneurysm Present",
+    "source_inventory_sha256": "c07558e618e6ebf62c45bfd0ee324ba070678cfa59a6c542aaac1cd070c9914c",
+    "source_train_csv_sha256": "76560ca31dd33ec00148ae3c879813bf6356a808b7580324f6b7ccd660e083f0"
+  },
+  "assignment_sha256": "ca55c59794ee7a711e1be68d43cf489d2c0d3e8e20f2f1654e17f0105968d8ff",
+  "series": 4348,
+  "observed_patient_overlap": 0,
+  "observed_study_overlap": 0,
+  "outputs_sha256": {
+    "split_manifest.csv": "39bc1a7aa1e5e52e059004249223e8ff048fe5a0c3196a3a83860c1802fdd0bf",
+    "split_sizes.csv": "e25fc6d63d294ce2af651ce77be07e4a14bce4d091043664e9170c76c1f6a0af",
+    "split_label_support.csv": "6921273b1317714acf3eeb0fa72a480802bc3aa4ffbdb0fa616c9ff4fdcbe464"
+  }
+}

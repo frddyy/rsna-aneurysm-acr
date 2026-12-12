@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using this metadata."
+title: "Adaptive Versus Tuned Global Decision Thresholds for Multilabel Intracranial Aneurysm Classification in Volumetric Neuroimaging"
+type: software
+authors:
+  - family-names: Fauzan
+    given-names: Mochamad Ferdy
+  - family-names: Widhiyasana
+    given-names: Yudi
+repository-code: "https://github.com/frddyy/rsna-aneurysm-acr"
+version: "1.0.0"

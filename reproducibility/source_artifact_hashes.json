@@ -1,0 +1,128 @@
+{
+  "experiment_id": "rsna-acr-001",
+  "description": "Fingerprints of original experiment artifacts. Listing a fingerprint does not imply that the corresponding artifact is publicly available.",
+  "hash_algorithm": "SHA-256",
+  "artifact_count": 24,
+  "artifacts": [
+    {
+      "filename": "split_label_support.csv",
+      "size_bytes": 43637,
+      "sha256": "6921273b1317714acf3eeb0fa72a480802bc3aa4ffbdb0fa616c9ff4fdcbe464"
+    },
+    {
+      "filename": "split_lock.json",
+      "size_bytes": 1023,
+      "sha256": "9f45dceb2fab05516ee2a2752f7d71b8006c996d4441eec17e22af21b82d73fd"
+    },
+    {
+      "filename": "split_manifest.csv",
+      "size_bytes": 907280,
+      "sha256": "39bc1a7aa1e5e52e059004249223e8ff048fe5a0c3196a3a83860c1802fdd0bf"
+    },
+    {
+      "filename": "split_sizes.csv",
+      "size_bytes": 238,
+      "sha256": "e25fc6d63d294ce2af651ce77be07e4a14bce4d091043664e9170c76c1f6a0af"
+    },
+    {
+      "filename": "calibration_cache_report.json",
+      "size_bytes": 2226,
+      "sha256": "2d779d3237b95e77b279958abfbb1fff231ca649e23e2c119fe45eb315212ea7"
+    },
+    {
+      "filename": "calibration_cohort_lock.json",
+      "size_bytes": 124859,
+      "sha256": "794840f151db441f195d209ae69dc79e9321e769955305b45ce7a94443d118b6"
+    },
+    {
+      "filename": "calibration_cta_recovery_report.csv",
+      "size_bytes": 1439,
+      "sha256": "c1a139fc4d36fa2b1d1282e4ec124fac27530729ef667650044004c940384fce"
+    },
+    {
+      "filename": "selected_checkpoints.json",
+      "size_bytes": 8497,
+      "sha256": "86c0b0c6655d98e0255b76430f1636a21c7f5f6d3437b3687d5d192bd2181fb0"
+    },
+    {
+      "filename": "volumetric_cnn_fold1_epoch1_checkpoint.pt",
+      "size_bytes": 1810008,
+      "sha256": "1991f97962eeccf61ff8901bd86f7e83f577b59d80f79dce5f5c4a77fdbacf95"
+    },
+    {
+      "filename": "volumetric_cnn_fold2_epoch3_checkpoint.pt",
+      "size_bytes": 1810392,
+      "sha256": "321906c2ab4438ee7db9f7d991f70a7b3b377bfaf6cf936e9dc935cf7a9e2bc1"
+    },
+    {
+      "filename": "volumetric_cnn_fold3_epoch2_checkpoint.pt",
+      "size_bytes": 1810456,
+      "sha256": "a040b95d7d645df23da88cae70839d5291e85aa16d60a116ab05f5149976cb0b"
+    },
+    {
+      "filename": "volumetric_cnn_fold4_epoch1_checkpoint.pt",
+      "size_bytes": 1810200,
+      "sha256": "49c8c778d06666395f25ac951cc8ddf58009f3164b9442e56667d5cb2ccde305"
+    },
+    {
+      "filename": "volumetric_cnn_fold5_epoch1_checkpoint.pt",
+      "size_bytes": 1810328,
+      "sha256": "df193c74eca5a392a274963b2792eb6b458f8a1f49e25815b546f9aacc2ce01f"
+    },
+    {
+      "filename": "volumetric_transformer_fold1_epoch1_checkpoint.pt",
+      "size_bytes": 1210989,
+      "sha256": "ccae36652d76097ec1c4c7e42c4e842dfc72bf718c4d0598e2187775e39122a5"
+    },
+    {
+      "filename": "volumetric_transformer_fold2_epoch1_checkpoint.pt",
+      "size_bytes": 1211309,
+      "sha256": "41ac0521dd53625688ecff45e9fc8ddbecb6dffbdd8097c01354b39fea5984a5"
+    },
+    {
+      "filename": "volumetric_transformer_fold3_epoch3_checkpoint.pt",
+      "size_bytes": 1211501,
+      "sha256": "0a3d06bf36e05389abb0fa517bcc16be41016a65914ba36e2465f28c6b98dc01"
+    },
+    {
+      "filename": "volumetric_transformer_fold4_epoch3_checkpoint.pt",
+      "size_bytes": 1211309,
+      "sha256": "81c6a8d6088b405c94a218cfc1fb0157e11bcfadba289ce4effea97de6324ab8"
+    },
+    {
+      "filename": "volumetric_transformer_fold5_epoch3_checkpoint.pt",
+      "size_bytes": 1211437,
+      "sha256": "5c608bd6c32bd60c2c653a12d84c76205f6ca15838b5366e2402dda4c5ebd364"
+    },
+    {
+      "filename": "test_cohort_lock.json",
+      "size_bytes": 199950,
+      "sha256": "9973f7d7fa1452abbeb0468c2a28218dea066a53a28610eeed4609168f1c65fe"
+    },
+    {
+      "filename": "test_cta_recovery_report.json",
+      "size_bytes": 4074,
+      "sha256": "68ded525dc8b8015ac31e70ba05956b2a20b0974c797901faea77a4b920b6bf2"
+    },
+    {
+      "filename": "test_protocol_lock.json",
+      "size_bytes": 25432,
+      "sha256": "c5b8335a91d308750cdab61a4ff695a56df558b3cab46a2d7d20a4b8c6f42d38"
+    },
+    {
+      "filename": "development_cohort_lock.json",
+      "size_bytes": 880,
+      "sha256": "c10645befb5c91e2cf675f284abcc57ad62d0bffcfaed56aba31ecac3da8c56e"
+    },
+    {
+      "filename": "development_manifest_final.csv",
+      "size_bytes": 735269,
+      "sha256": "3f7d636e6d80d2eee48b6bb7493207853e6949908766f7553bc3481c20f44a9e"
+    },
+    {
+      "filename": "development_qc_exclusions.csv",
+      "size_bytes": 2494,
+      "sha256": "8b386a79e34cba768b760d4d74ddc7d2b9dc535bec9f39c0f59d69083c489be6"
+    }
+  ]
+}

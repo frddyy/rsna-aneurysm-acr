@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" width="900" height="632" viewBox="0 0 900 632">
+<title id="title">Held-out ACR comparisons</title>
+<rect width="900" height="632" fill="white"/>
+<text x="20" y="32" fill="#172033" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="start">Held-out ACR comparisons</text>
+<text x="20" y="55" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Matched difference in false positives per series (95% paired bootstrap CI)</text>
+<text x="20" y="75" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Negative values favor ACR. Positive values favor global thresholding.</text>
+<text x="20" y="110" fill="#172033" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Aneurysm Present</text>
+<line x1="607.5" y1="122" x2="607.5" y2="315" stroke="#94a3b8" stroke-width="1"/>
+<text x="20" y="140" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">CNN · ACR · floor 0.01</text>
+<line x1="607.5" y1="136" x2="607.5" y2="136" stroke="#1d4e89" stroke-width="2"/>
+<line x1="607.5" y1="132" x2="607.5" y2="140" stroke="#1d4e89" stroke-width="2"/>
+<line x1="607.5" y1="132" x2="607.5" y2="140" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="607.5" cy="136" r="4" fill="#1d4e89"/>
+<text x="20" y="164" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">CNN · Temperature-scaled ACR · floor 0.01</text>
+<line x1="607.5" y1="160" x2="607.5" y2="160" stroke="#1d4e89" stroke-width="2"/>
+<line x1="607.5" y1="156" x2="607.5" y2="164" stroke="#1d4e89" stroke-width="2"/>
+<line x1="607.5" y1="156" x2="607.5" y2="164" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="607.5" cy="160" r="4" fill="#1d4e89"/>
+<text x="20" y="188" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">CNN · ACR · floor 0.10</text>
+<line x1="607.5" y1="184" x2="607.5" y2="184" stroke="#1d4e89" stroke-width="2"/>
+<line x1="607.5" y1="180" x2="607.5" y2="188" stroke="#1d4e89" stroke-width="2"/>
+<line x1="607.5" y1="180" x2="607.5" y2="188" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="607.5" cy="184" r="4" fill="#1d4e89"/>
+<text x="20" y="212" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">CNN · Temperature-scaled ACR · floor 0.10</text>
+<line x1="607.5" y1="208" x2="607.5" y2="208" stroke="#1d4e89" stroke-width="2"/>
+<line x1="607.5" y1="204" x2="607.5" y2="212" stroke="#1d4e89" stroke-width="2"/>
+<line x1="607.5" y1="204" x2="607.5" y2="212" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="607.5" cy="208" r="4" fill="#1d4e89"/>
+<text x="20" y="236" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Transformer · ACR · floor 0.01</text>
+<line x1="633.4486607142853" y1="232" x2="815.0892857142858" y2="232" stroke="#1d4e89" stroke-width="2"/>
+<line x1="633.4486607142853" y1="228" x2="633.4486607142853" y2="236" stroke="#1d4e89" stroke-width="2"/>
+<line x1="815.0892857142858" y1="228" x2="815.0892857142858" y2="236" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="711.2946428571427" cy="232" r="4" fill="#1d4e89"/>
+<text x="20" y="260" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Transformer · Temperature-scaled ACR · floor 0.01</text>
+<line x1="607.5" y1="256" x2="737.2433035714282" y2="256" stroke="#1d4e89" stroke-width="2"/>
+<line x1="607.5" y1="252" x2="607.5" y2="260" stroke="#1d4e89" stroke-width="2"/>
+<line x1="737.2433035714282" y1="252" x2="737.2433035714282" y2="260" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="659.3973214285713" cy="256" r="4" fill="#1d4e89"/>
+<text x="20" y="284" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Transformer · ACR · floor 0.10</text>
+<line x1="633.4486607142853" y1="280" x2="815.0892857142858" y2="280" stroke="#1d4e89" stroke-width="2"/>
+<line x1="633.4486607142853" y1="276" x2="633.4486607142853" y2="284" stroke="#1d4e89" stroke-width="2"/>
+<line x1="815.0892857142858" y1="276" x2="815.0892857142858" y2="284" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="711.2946428571427" cy="280" r="4" fill="#1d4e89"/>
+<text x="20" y="308" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Transformer · Temperature-scaled ACR · floor 0.10</text>
+<line x1="607.5" y1="304" x2="737.2433035714282" y2="304" stroke="#1d4e89" stroke-width="2"/>
+<line x1="607.5" y1="300" x2="607.5" y2="308" stroke="#1d4e89" stroke-width="2"/>
+<line x1="737.2433035714282" y1="300" x2="737.2433035714282" y2="308" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="659.3973214285713" cy="304" r="4" fill="#1d4e89"/>
+<line x1="375" y1="316" x2="840" y2="316" stroke="#94a3b8" stroke-width="1"/>
+<text x="375.0" y="334" fill="#172033" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle">-0.014</text>
+<text x="491.25" y="334" fill="#172033" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle">-0.007</text>
+<text x="607.5" y="334" fill="#172033" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle">0.000</text>
+<text x="723.75" y="334" fill="#172033" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle">0.007</text>
+<text x="840.0" y="334" fill="#172033" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle">0.014</text>
+<text x="20" y="363" fill="#172033" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Anatomical micro-average</text>
+<line x1="607.5" y1="375" x2="607.5" y2="568" stroke="#94a3b8" stroke-width="1"/>
+<text x="20" y="393" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">CNN · ACR · floor 0.01</text>
+<text x="835" y="393" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="end">Unmatched</text>
+<text x="20" y="417" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">CNN · Temperature-scaled ACR · floor 0.01</text>
+<text x="835" y="417" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="end">Unmatched</text>
+<text x="20" y="441" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">CNN · ACR · floor 0.10</text>
+<text x="835" y="441" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="end">Unmatched</text>
+<text x="20" y="465" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">CNN · Temperature-scaled ACR · floor 0.10</text>
+<text x="835" y="465" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="end">Unmatched</text>
+<text x="20" y="489" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Transformer · ACR · floor 0.01</text>
+<line x1="661.2046908315563" y1="485" x2="815.0892857142857" y2="485" stroke="#1d4e89" stroke-width="2"/>
+<line x1="661.2046908315563" y1="481" x2="661.2046908315563" y2="489" stroke="#1d4e89" stroke-width="2"/>
+<line x1="815.0892857142857" y1="481" x2="815.0892857142857" y2="489" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="737.6305970149249" cy="485" r="4" fill="#1d4e89"/>
+<text x="20" y="513" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Transformer · Temperature-scaled ACR · floor 0.01</text>
+<line x1="633.293743336887" y1="509" x2="785.1644123134326" y2="509" stroke="#1d4e89" stroke-width="2"/>
+<line x1="633.293743336887" y1="505" x2="633.293743336887" y2="513" stroke="#1d4e89" stroke-width="2"/>
+<line x1="785.1644123134326" y1="505" x2="785.1644123134326" y2="513" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="709.7454690831553" cy="509" r="4" fill="#1d4e89"/>
+<text x="20" y="537" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Transformer · ACR · floor 0.10</text>
+<line x1="661.2046908315563" y1="533" x2="815.0892857142857" y2="533" stroke="#1d4e89" stroke-width="2"/>
+<line x1="661.2046908315563" y1="529" x2="661.2046908315563" y2="537" stroke="#1d4e89" stroke-width="2"/>
+<line x1="815.0892857142857" y1="529" x2="815.0892857142857" y2="537" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="737.6305970149249" cy="533" r="4" fill="#1d4e89"/>
+<text x="20" y="561" fill="#172033" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Transformer · Temperature-scaled ACR · floor 0.10</text>
+<line x1="633.293743336887" y1="557" x2="785.1644123134326" y2="557" stroke="#1d4e89" stroke-width="2"/>
+<line x1="633.293743336887" y1="553" x2="633.293743336887" y2="561" stroke="#1d4e89" stroke-width="2"/>
+<line x1="785.1644123134326" y1="553" x2="785.1644123134326" y2="561" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="709.7454690831553" cy="557" r="4" fill="#1d4e89"/>
+<line x1="375" y1="569" x2="840" y2="569" stroke="#94a3b8" stroke-width="1"/>
+<text x="375.0" y="587" fill="#172033" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle">-0.346</text>
+<text x="491.25" y="587" fill="#172033" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle">-0.173</text>
+<text x="607.5" y="587" fill="#172033" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle">0.000</text>
+<text x="723.75" y="587" fill="#172033" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle">0.173</text>
+<text x="840.0" y="587" fill="#172033" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle">0.346</text>
+</svg>

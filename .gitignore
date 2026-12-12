@@ -221,3 +221,50 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Local system files
+.DS_Store
+__MACOSX/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+*.pem
+
+# Private research data
+/private/
+/data/
+/cache/
+/staging/
+*.dcm
+*.dicom
+*.npz
+*.npy
+
+# Raw experiment archives
+*.zip
+
+# Model checkpoints pending publication review
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Restricted cohort metadata
+split_manifest.csv
+development_manifest_final.csv
+calibration_cohort_lock.json
+test_cohort_lock.json
+development_qc_exclusions.csv
+collection_manifest.json
+
+# Notebook temporary files
+.virtual_documents/
+.ipynb_checkpoints/
+
+# Withheld post hoc MIRA audit artifacts
+/results/patient_overlap/

@@ -1,0 +1,29 @@
+{
+  "experiment_id": "rsna-acr-001",
+  "unit": "imaging_series",
+  "partitions": {
+    "development": {
+      "initial": 3044,
+      "included": 3034,
+      "excluded": 10
+    },
+    "calibration": {
+      "initial": 652,
+      "included": 649,
+      "excluded": 3
+    },
+    "test": {
+      "initial": 652,
+      "included": 651,
+      "excluded": 1
+    }
+  },
+  "total": {
+    "initial": 4348,
+    "included": 4334,
+    "excluded": 14
+  },
+  "source_train_csv_sha256": "76560ca31dd33ec00148ae3c879813bf6356a808b7580324f6b7ccd660e083f0",
+  "split_manifest_sha256": "39bc1a7aa1e5e52e059004249223e8ff048fe5a0c3196a3a83860c1802fdd0bf",
+  "interpretation": "Original experimental partitions. Patient independence was not established. See the post hoc MIRA overlap audit."
+}

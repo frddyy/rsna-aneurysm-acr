@@ -1,0 +1,178 @@
+{
+  "experiment_id": "rsna-acr-001",
+  "status": "release_candidate",
+  "hash_algorithm": "SHA-256",
+  "artifact_count": 34,
+  "artifacts": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 5350,
+      "sha256": "c32d00f37b691a1cf258ea3d69d0742bc191e5966b527f12c0c245e92fe89b16"
+    },
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 451,
+      "sha256": "7a999ec1adf70a32f5ebd7d5b8d4054a8de11f569802080894a1fd29d2b47829"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1078,
+      "sha256": "803d3ef03fa20f79633811e2acd744d5d9c1225fecf0f248cba300fb30b745fd"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4958,
+      "sha256": "da2966680c97ea3edeb798966236c2695a8539d05626cd1e6851d3acc3c8187c"
+    },
+    {
+      "path": "checkpoints/selected_checkpoints.json",
+      "size_bytes": 2677,
+      "sha256": "032281e2bfd725537937a632100dc8a6421564eef5331be02ca440520f384409"
+    },
+    {
+      "path": "configs/test_protocol_lock.json",
+      "size_bytes": 25432,
+      "sha256": "c5b8335a91d308750cdab61a4ff695a56df558b3cab46a2d7d20a4b8c6f42d38"
+    },
+    {
+      "path": "docs/ARTIFACTS.md",
+      "size_bytes": 3765,
+      "sha256": "695aa80913bb557c5495ee68b824417aef328214e7da3327c58f62d794ffdf51"
+    },
+    {
+      "path": "docs/DATA_ACCESS.md",
+      "size_bytes": 2450,
+      "sha256": "0cecb70145846375c9b07c374a2555ecb2d87de8b95b137f902a2ab72a85bee8"
+    },
+    {
+      "path": "docs/LIMITATIONS.md",
+      "size_bytes": 2470,
+      "sha256": "5b5d0e92575f3854e40e47f028a9e8c29e4b18ec65988423aad3994b0a4f8343"
+    },
+    {
+      "path": "docs/REPRODUCTION.md",
+      "size_bytes": 6382,
+      "sha256": "8b9ff7b64978a22711884194abb93268d50402d419556926206f8f28622c04dd"
+    },
+    {
+      "path": "notebooks/rsna-aneurysm-detection-acr-experiment.ipynb",
+      "size_bytes": 722083,
+      "sha256": "dfde351dabc4462815bb7463e3d98895f5f8aa640584b4cd5e4946f485ad21a1"
+    },
+    {
+      "path": "reproducibility/cohort_summary.json",
+      "size_bytes": 771,
+      "sha256": "8520c9433aa82a3751523750733d6b11622a9039ce331a959d43bf2458c7d1e0"
+    },
+    {
+      "path": "reproducibility/development_cohort_lock.json",
+      "size_bytes": 880,
+      "sha256": "c10645befb5c91e2cf675f284abcc57ad62d0bffcfaed56aba31ecac3da8c56e"
+    },
+    {
+      "path": "reproducibility/environment.json",
+      "size_bytes": 1012,
+      "sha256": "c5f73fdb7b93deda04f0b3e946322523257e627aa0fbc2648d9401da523524c7"
+    },
+    {
+      "path": "reproducibility/source_artifact_hashes.json",
+      "size_bytes": 4565,
+      "sha256": "93d9b7b42d353a02c4cb6fccd677369e438e6ca20b2f5f502323e162bd0669d6"
+    },
+    {
+      "path": "reproducibility/split_lock.json",
+      "size_bytes": 1023,
+      "sha256": "9f45dceb2fab05516ee2a2752f7d71b8006c996d4441eec17e22af21b82d73fd"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 302,
+      "sha256": "6c55e7648cea9e8522cd721ffe255e3cee08fb2c6102888fbba58698b1908636"
+    },
+    {
+      "path": "results/cohort/split_label_support.csv",
+      "size_bytes": 43637,
+      "sha256": "6921273b1317714acf3eeb0fa72a480802bc3aa4ffbdb0fa616c9ff4fdcbe464"
+    },
+    {
+      "path": "results/cohort/split_sizes.csv",
+      "size_bytes": 238,
+      "sha256": "e25fc6d63d294ce2af651ce77be07e4a14bce4d091043664e9170c76c1f6a0af"
+    },
+    {
+      "path": "results/frozen/acr_paired_comparisons.svg",
+      "size_bytes": 10253,
+      "sha256": "88824c8f914738f4863da92a534e60e910866acf356a67cf1da18932625b6f28"
+    },
+    {
+      "path": "results/frozen/overall_operating_points.csv",
+      "size_bytes": 7491,
+      "sha256": "f0f1c899b0cc1fdb1da5704a13cd3f92d9ea21909f2dc3d80a022d8772c00dd2"
+    },
+    {
+      "path": "results/frozen/paired_comparisons.csv",
+      "size_bytes": 25605,
+      "sha256": "a68c2f3323d73bd967d877ce13aa027eafb2aa4e2dba9d57ca3be38318e3859b"
+    },
+    {
+      "path": "results/frozen/stratified_operating_points.csv",
+      "size_bytes": 249033,
+      "sha256": "08ef955e0f614794ab0b16bf3252f4987078a60c3d4ee3fe17ac2fcba07682b9"
+    },
+    {
+      "path": "results/secondary/frozen_confusion_diagnostics.csv",
+      "size_bytes": 232477,
+      "sha256": "eb7b002cde22e3359f73a6573e529d5182d98659915b986d5d8a1e81c5dc10ab"
+    },
+    {
+      "path": "results/secondary/score_diagnostics.csv",
+      "size_bytes": 215844,
+      "sha256": "08eb415ea40f1fa752318153db1e663bc1fdf4bb3e3bee9a2dbb80fe49e72211"
+    },
+    {
+      "path": "results/secondary/secondary_comparisons.csv",
+      "size_bytes": 6719,
+      "sha256": "f2194ae42cbda26c2b284bc36e66ea1bc8d409f885ef0e789b84940319e45f27"
+    },
+    {
+      "path": "results/secondary/secondary_thresholds.csv",
+      "size_bytes": 11582,
+      "sha256": "43cb567ea8533cea3ef89a8225e4357d14657992abe3c239a51de7ada6590cdc"
+    },
+    {
+      "path": "results/training/development_epoch_metrics.csv",
+      "size_bytes": 5933,
+      "sha256": "8c6cc7d493df65452ce2329536da98863916a663ba6e6f43549d603b6b48e75e"
+    },
+    {
+      "path": "results/training/development_loss_summary.csv",
+      "size_bytes": 721,
+      "sha256": "f92b23993afdc217eddae300d5eed5bfc6818101d3de82df3ac03d90c888ed42"
+    },
+    {
+      "path": "results/training/selected_fold_metrics.csv",
+      "size_bytes": 1349,
+      "sha256": "4ce9a1541584a3691fbc8834028cb739205a0deb04481f3a06d71e64a68b7fa6"
+    },
+    {
+      "path": "results/xai/xai_summary.json",
+      "size_bytes": 767,
+      "sha256": "7efbfcdea913aa3b190cf047840581cf06d8d9f00d537f8027e17c5a164db7c6"
+    },
+    {
+      "path": "scripts/export_training_metrics.py",
+      "size_bytes": 4114,
+      "sha256": "a65ac9b38a679135f4d25b5ba815747fa0c7f0949004d4a3b2826f3524a77f3c"
+    },
+    {
+      "path": "scripts/generate_release_manifest.py",
+      "size_bytes": 2270,
+      "sha256": "e945f6f97f60cba550368a2105d943432bbbafff1ad1732655deebefeab3022e"
+    },
+    {
+      "path": "scripts/verify_release_manifest.py",
+      "size_bytes": 1877,
+      "sha256": "c5d236a38fcb85fbd02638f99516e50172733b5fa6381cdd6e57ac4852d86660"
+    }
+  ]
+}

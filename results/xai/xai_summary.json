@@ -1,0 +1,20 @@
+{
+  "analysis": "Exploratory gradient x input attribution",
+  "selected_series": 11,
+  "outcome_counts": {
+    "TP": 4,
+    "FP": 4,
+    "FN": 3
+  },
+  "reference_positive_series": 7,
+  "valid_reference_points": 9,
+  "median_nearest_distance_mm": 91.32815969017753,
+  "min_nearest_distance_mm": 32.55519334118592,
+  "max_nearest_distance_mm": 118.40124885858846,
+  "provenance": {
+    "predictions_sha256": "4c8926d94c87a932bd650929e35fe9031c1cd87b4e42f4b4acd344e777d45602",
+    "localizers_sha256": "2f8ebbc8aab2b18cc71b4a265a7be537eaf7c9a6afafbd7e0b044fbf30c1b405",
+    "test_protocol_sha256": "b0ac60a64e8c8fe7c2296b376003d754b89c961c2560921594ef3aa480227dbc"
+  },
+  "interpretation": "Exploratory selected-case analysis, not validated localization performance."
+}

@@ -1,0 +1,561 @@
+partition,scope,modality,label,series,positive_count,negative_count,roc_auc_eligible
+development,pooled,,Left Infraclinoid Internal Carotid Artery,3044,54,2990,True
+development,pooled,,Right Infraclinoid Internal Carotid Artery,3044,69,2975,True
+development,pooled,,Left Supraclinoid Internal Carotid Artery,3044,232,2812,True
+development,pooled,,Right Supraclinoid Internal Carotid Artery,3044,196,2848,True
+development,pooled,,Left Middle Cerebral Artery,3044,154,2890,True
+development,pooled,,Right Middle Cerebral Artery,3044,206,2838,True
+development,pooled,,Anterior Communicating Artery,3044,255,2789,True
+development,pooled,,Left Anterior Cerebral Artery,3044,32,3012,True
+development,pooled,,Right Anterior Cerebral Artery,3044,40,3004,True
+development,pooled,,Left Posterior Communicating Artery,3044,60,2984,True
+development,pooled,,Right Posterior Communicating Artery,3044,71,2973,True
+development,pooled,,Basilar Tip,3044,76,2968,True
+development,pooled,,Other Posterior Circulation,3044,79,2965,True
+development,pooled,,Aneurysm Present,3044,1301,1743,True
+development,modality,CTA,Left Infraclinoid Internal Carotid Artery,1265,23,1242,True
+development,modality,CTA,Right Infraclinoid Internal Carotid Artery,1265,32,1233,True
+development,modality,CTA,Left Supraclinoid Internal Carotid Artery,1265,101,1164,True
+development,modality,CTA,Right Supraclinoid Internal Carotid Artery,1265,73,1192,True
+development,modality,CTA,Left Middle Cerebral Artery,1265,92,1173,True
+development,modality,CTA,Right Middle Cerebral Artery,1265,112,1153,True
+development,modality,CTA,Anterior Communicating Artery,1265,163,1102,True
+development,modality,CTA,Left Anterior Cerebral Artery,1265,22,1243,True
+development,modality,CTA,Right Anterior Cerebral Artery,1265,25,1240,True
+development,modality,CTA,Left Posterior Communicating Artery,1265,43,1222,True
+development,modality,CTA,Right Posterior Communicating Artery,1265,52,1213,True
+development,modality,CTA,Basilar Tip,1265,46,1219,True
+development,modality,CTA,Other Posterior Circulation,1265,45,1220,True
+development,modality,CTA,Aneurysm Present,1265,680,585,True
+development,modality,MRA,Left Infraclinoid Internal Carotid Artery,877,22,855,True
+development,modality,MRA,Right Infraclinoid Internal Carotid Artery,877,26,851,True
+development,modality,MRA,Left Supraclinoid Internal Carotid Artery,877,87,790,True
+development,modality,MRA,Right Supraclinoid Internal Carotid Artery,877,86,791,True
+development,modality,MRA,Left Middle Cerebral Artery,877,39,838,True
+development,modality,MRA,Right Middle Cerebral Artery,877,57,820,True
+development,modality,MRA,Anterior Communicating Artery,877,57,820,True
+development,modality,MRA,Left Anterior Cerebral Artery,877,6,871,True
+development,modality,MRA,Right Anterior Cerebral Artery,877,8,869,True
+development,modality,MRA,Left Posterior Communicating Artery,877,9,868,True
+development,modality,MRA,Right Posterior Communicating Artery,877,14,863,True
+development,modality,MRA,Basilar Tip,877,17,860,True
+development,modality,MRA,Other Posterior Circulation,877,17,860,True
+development,modality,MRA,Aneurysm Present,877,388,489,True
+development,modality,MRI T1post,Left Infraclinoid Internal Carotid Artery,213,2,211,True
+development,modality,MRI T1post,Right Infraclinoid Internal Carotid Artery,213,2,211,True
+development,modality,MRI T1post,Left Supraclinoid Internal Carotid Artery,213,10,203,True
+development,modality,MRI T1post,Right Supraclinoid Internal Carotid Artery,213,8,205,True
+development,modality,MRI T1post,Left Middle Cerebral Artery,213,5,208,True
+development,modality,MRI T1post,Right Middle Cerebral Artery,213,7,206,True
+development,modality,MRI T1post,Anterior Communicating Artery,213,6,207,True
+development,modality,MRI T1post,Left Anterior Cerebral Artery,213,2,211,True
+development,modality,MRI T1post,Right Anterior Cerebral Artery,213,2,211,True
+development,modality,MRI T1post,Left Posterior Communicating Artery,213,3,210,True
+development,modality,MRI T1post,Right Posterior Communicating Artery,213,2,211,True
+development,modality,MRI T1post,Basilar Tip,213,2,211,True
+development,modality,MRI T1post,Other Posterior Circulation,213,6,207,True
+development,modality,MRI T1post,Aneurysm Present,213,52,161,True
+development,modality,MRI T2,Left Infraclinoid Internal Carotid Artery,689,7,682,True
+development,modality,MRI T2,Right Infraclinoid Internal Carotid Artery,689,9,680,True
+development,modality,MRI T2,Left Supraclinoid Internal Carotid Artery,689,34,655,True
+development,modality,MRI T2,Right Supraclinoid Internal Carotid Artery,689,29,660,True
+development,modality,MRI T2,Left Middle Cerebral Artery,689,18,671,True
+development,modality,MRI T2,Right Middle Cerebral Artery,689,30,659,True
+development,modality,MRI T2,Anterior Communicating Artery,689,29,660,True
+development,modality,MRI T2,Left Anterior Cerebral Artery,689,2,687,True
+development,modality,MRI T2,Right Anterior Cerebral Artery,689,5,684,True
+development,modality,MRI T2,Left Posterior Communicating Artery,689,5,684,True
+development,modality,MRI T2,Right Posterior Communicating Artery,689,3,686,True
+development,modality,MRI T2,Basilar Tip,689,11,678,True
+development,modality,MRI T2,Other Posterior Circulation,689,11,678,True
+development,modality,MRI T2,Aneurysm Present,689,181,508,True
+calibration,pooled,,Left Infraclinoid Internal Carotid Artery,652,12,640,True
+calibration,pooled,,Right Infraclinoid Internal Carotid Artery,652,14,638,True
+calibration,pooled,,Left Supraclinoid Internal Carotid Artery,652,49,603,True
+calibration,pooled,,Right Supraclinoid Internal Carotid Artery,652,41,611,True
+calibration,pooled,,Left Middle Cerebral Artery,652,33,619,True
+calibration,pooled,,Right Middle Cerebral Artery,652,44,608,True
+calibration,pooled,,Anterior Communicating Artery,652,54,598,True
+calibration,pooled,,Left Anterior Cerebral Artery,652,7,645,True
+calibration,pooled,,Right Anterior Cerebral Artery,652,8,644,True
+calibration,pooled,,Left Posterior Communicating Artery,652,13,639,True
+calibration,pooled,,Right Posterior Communicating Artery,652,15,637,True
+calibration,pooled,,Basilar Tip,652,17,635,True
+calibration,pooled,,Other Posterior Circulation,652,17,635,True
+calibration,pooled,,Aneurysm Present,652,280,372,True
+calibration,modality,CTA,Left Infraclinoid Internal Carotid Artery,271,5,266,True
+calibration,modality,CTA,Right Infraclinoid Internal Carotid Artery,271,7,264,True
+calibration,modality,CTA,Left Supraclinoid Internal Carotid Artery,271,22,249,True
+calibration,modality,CTA,Right Supraclinoid Internal Carotid Artery,271,15,256,True
+calibration,modality,CTA,Left Middle Cerebral Artery,271,19,252,True
+calibration,modality,CTA,Right Middle Cerebral Artery,271,25,246,True
+calibration,modality,CTA,Anterior Communicating Artery,271,35,236,True
+calibration,modality,CTA,Left Anterior Cerebral Artery,271,5,266,True
+calibration,modality,CTA,Right Anterior Cerebral Artery,271,5,266,True
+calibration,modality,CTA,Left Posterior Communicating Artery,271,9,262,True
+calibration,modality,CTA,Right Posterior Communicating Artery,271,10,261,True
+calibration,modality,CTA,Basilar Tip,271,10,261,True
+calibration,modality,CTA,Other Posterior Circulation,271,10,261,True
+calibration,modality,CTA,Aneurysm Present,271,146,125,True
+calibration,modality,MRA,Left Infraclinoid Internal Carotid Artery,188,5,183,True
+calibration,modality,MRA,Right Infraclinoid Internal Carotid Artery,188,5,183,True
+calibration,modality,MRA,Left Supraclinoid Internal Carotid Artery,188,18,170,True
+calibration,modality,MRA,Right Supraclinoid Internal Carotid Artery,188,18,170,True
+calibration,modality,MRA,Left Middle Cerebral Artery,188,9,179,True
+calibration,modality,MRA,Right Middle Cerebral Artery,188,11,177,True
+calibration,modality,MRA,Anterior Communicating Artery,188,12,176,True
+calibration,modality,MRA,Left Anterior Cerebral Artery,188,1,187,True
+calibration,modality,MRA,Right Anterior Cerebral Artery,188,2,186,True
+calibration,modality,MRA,Left Posterior Communicating Artery,188,2,186,True
+calibration,modality,MRA,Right Posterior Communicating Artery,188,3,185,True
+calibration,modality,MRA,Basilar Tip,188,4,184,True
+calibration,modality,MRA,Other Posterior Circulation,188,4,184,True
+calibration,modality,MRA,Aneurysm Present,188,83,105,True
+calibration,modality,MRI T1post,Left Infraclinoid Internal Carotid Artery,46,1,45,True
+calibration,modality,MRI T1post,Right Infraclinoid Internal Carotid Artery,46,0,46,False
+calibration,modality,MRI T1post,Left Supraclinoid Internal Carotid Artery,46,2,44,True
+calibration,modality,MRI T1post,Right Supraclinoid Internal Carotid Artery,46,2,44,True
+calibration,modality,MRI T1post,Left Middle Cerebral Artery,46,1,45,True
+calibration,modality,MRI T1post,Right Middle Cerebral Artery,46,2,44,True
+calibration,modality,MRI T1post,Anterior Communicating Artery,46,1,45,True
+calibration,modality,MRI T1post,Left Anterior Cerebral Artery,46,0,46,False
+calibration,modality,MRI T1post,Right Anterior Cerebral Artery,46,0,46,False
+calibration,modality,MRI T1post,Left Posterior Communicating Artery,46,1,45,True
+calibration,modality,MRI T1post,Right Posterior Communicating Artery,46,1,45,True
+calibration,modality,MRI T1post,Basilar Tip,46,0,46,False
+calibration,modality,MRI T1post,Other Posterior Circulation,46,1,45,True
+calibration,modality,MRI T1post,Aneurysm Present,46,12,34,True
+calibration,modality,MRI T2,Left Infraclinoid Internal Carotid Artery,147,1,146,True
+calibration,modality,MRI T2,Right Infraclinoid Internal Carotid Artery,147,2,145,True
+calibration,modality,MRI T2,Left Supraclinoid Internal Carotid Artery,147,7,140,True
+calibration,modality,MRI T2,Right Supraclinoid Internal Carotid Artery,147,6,141,True
+calibration,modality,MRI T2,Left Middle Cerebral Artery,147,4,143,True
+calibration,modality,MRI T2,Right Middle Cerebral Artery,147,6,141,True
+calibration,modality,MRI T2,Anterior Communicating Artery,147,6,141,True
+calibration,modality,MRI T2,Left Anterior Cerebral Artery,147,1,146,True
+calibration,modality,MRI T2,Right Anterior Cerebral Artery,147,1,146,True
+calibration,modality,MRI T2,Left Posterior Communicating Artery,147,1,146,True
+calibration,modality,MRI T2,Right Posterior Communicating Artery,147,1,146,True
+calibration,modality,MRI T2,Basilar Tip,147,3,144,True
+calibration,modality,MRI T2,Other Posterior Circulation,147,2,145,True
+calibration,modality,MRI T2,Aneurysm Present,147,39,108,True
+test,pooled,,Left Infraclinoid Internal Carotid Artery,652,12,640,True
+test,pooled,,Right Infraclinoid Internal Carotid Artery,652,15,637,True
+test,pooled,,Left Supraclinoid Internal Carotid Artery,652,49,603,True
+test,pooled,,Right Supraclinoid Internal Carotid Artery,652,41,611,True
+test,pooled,,Left Middle Cerebral Artery,652,32,620,True
+test,pooled,,Right Middle Cerebral Artery,652,44,608,True
+test,pooled,,Anterior Communicating Artery,652,54,598,True
+test,pooled,,Left Anterior Cerebral Artery,652,7,645,True
+test,pooled,,Right Anterior Cerebral Artery,652,8,644,True
+test,pooled,,Left Posterior Communicating Artery,652,13,639,True
+test,pooled,,Right Posterior Communicating Artery,652,15,637,True
+test,pooled,,Basilar Tip,652,17,635,True
+test,pooled,,Other Posterior Circulation,652,17,635,True
+test,pooled,,Aneurysm Present,652,282,370,True
+test,modality,CTA,Left Infraclinoid Internal Carotid Artery,272,5,267,True
+test,modality,CTA,Right Infraclinoid Internal Carotid Artery,272,7,265,True
+test,modality,CTA,Left Supraclinoid Internal Carotid Artery,272,22,250,True
+test,modality,CTA,Right Supraclinoid Internal Carotid Artery,272,16,256,True
+test,modality,CTA,Left Middle Cerebral Artery,272,19,253,True
+test,modality,CTA,Right Middle Cerebral Artery,272,24,248,True
+test,modality,CTA,Anterior Communicating Artery,272,34,238,True
+test,modality,CTA,Left Anterior Cerebral Artery,272,5,267,True
+test,modality,CTA,Right Anterior Cerebral Artery,272,5,267,True
+test,modality,CTA,Left Posterior Communicating Artery,272,10,262,True
+test,modality,CTA,Right Posterior Communicating Artery,272,11,261,True
+test,modality,CTA,Basilar Tip,272,9,263,True
+test,modality,CTA,Other Posterior Circulation,272,10,262,True
+test,modality,CTA,Aneurysm Present,272,147,125,True
+test,modality,MRA,Left Infraclinoid Internal Carotid Artery,187,5,182,True
+test,modality,MRA,Right Infraclinoid Internal Carotid Artery,187,5,182,True
+test,modality,MRA,Left Supraclinoid Internal Carotid Artery,187,18,169,True
+test,modality,MRA,Right Supraclinoid Internal Carotid Artery,187,17,170,True
+test,modality,MRA,Left Middle Cerebral Artery,187,8,179,True
+test,modality,MRA,Right Middle Cerebral Artery,187,12,175,True
+test,modality,MRA,Anterior Communicating Artery,187,12,175,True
+test,modality,MRA,Left Anterior Cerebral Artery,187,2,185,True
+test,modality,MRA,Right Anterior Cerebral Artery,187,2,185,True
+test,modality,MRA,Left Posterior Communicating Artery,187,2,185,True
+test,modality,MRA,Right Posterior Communicating Artery,187,3,184,True
+test,modality,MRA,Basilar Tip,187,4,183,True
+test,modality,MRA,Other Posterior Circulation,187,4,183,True
+test,modality,MRA,Aneurysm Present,187,84,103,True
+test,modality,MRI T1post,Left Infraclinoid Internal Carotid Artery,46,1,45,True
+test,modality,MRI T1post,Right Infraclinoid Internal Carotid Artery,46,1,45,True
+test,modality,MRI T1post,Left Supraclinoid Internal Carotid Artery,46,2,44,True
+test,modality,MRI T1post,Right Supraclinoid Internal Carotid Artery,46,2,44,True
+test,modality,MRI T1post,Left Middle Cerebral Artery,46,1,45,True
+test,modality,MRI T1post,Right Middle Cerebral Artery,46,2,44,True
+test,modality,MRI T1post,Anterior Communicating Artery,46,2,44,True
+test,modality,MRI T1post,Left Anterior Cerebral Artery,46,0,46,False
+test,modality,MRI T1post,Right Anterior Cerebral Artery,46,0,46,False
+test,modality,MRI T1post,Left Posterior Communicating Artery,46,0,46,False
+test,modality,MRI T1post,Right Posterior Communicating Artery,46,0,46,False
+test,modality,MRI T1post,Basilar Tip,46,1,45,True
+test,modality,MRI T1post,Other Posterior Circulation,46,1,45,True
+test,modality,MRI T1post,Aneurysm Present,46,13,33,True
+test,modality,MRI T2,Left Infraclinoid Internal Carotid Artery,147,1,146,True
+test,modality,MRI T2,Right Infraclinoid Internal Carotid Artery,147,2,145,True
+test,modality,MRI T2,Left Supraclinoid Internal Carotid Artery,147,7,140,True
+test,modality,MRI T2,Right Supraclinoid Internal Carotid Artery,147,6,141,True
+test,modality,MRI T2,Left Middle Cerebral Artery,147,4,143,True
+test,modality,MRI T2,Right Middle Cerebral Artery,147,6,141,True
+test,modality,MRI T2,Anterior Communicating Artery,147,6,141,True
+test,modality,MRI T2,Left Anterior Cerebral Artery,147,0,147,False
+test,modality,MRI T2,Right Anterior Cerebral Artery,147,1,146,True
+test,modality,MRI T2,Left Posterior Communicating Artery,147,1,146,True
+test,modality,MRI T2,Right Posterior Communicating Artery,147,1,146,True
+test,modality,MRI T2,Basilar Tip,147,3,144,True
+test,modality,MRI T2,Other Posterior Circulation,147,2,145,True
+test,modality,MRI T2,Aneurysm Present,147,38,109,True
+development_fold_1,pooled,,Left Infraclinoid Internal Carotid Artery,609,11,598,True
+development_fold_1,pooled,,Right Infraclinoid Internal Carotid Artery,609,13,596,True
+development_fold_1,pooled,,Left Supraclinoid Internal Carotid Artery,609,46,563,True
+development_fold_1,pooled,,Right Supraclinoid Internal Carotid Artery,609,39,570,True
+development_fold_1,pooled,,Left Middle Cerebral Artery,609,31,578,True
+development_fold_1,pooled,,Right Middle Cerebral Artery,609,41,568,True
+development_fold_1,pooled,,Anterior Communicating Artery,609,51,558,True
+development_fold_1,pooled,,Left Anterior Cerebral Artery,609,6,603,True
+development_fold_1,pooled,,Right Anterior Cerebral Artery,609,8,601,True
+development_fold_1,pooled,,Left Posterior Communicating Artery,609,12,597,True
+development_fold_1,pooled,,Right Posterior Communicating Artery,609,15,594,True
+development_fold_1,pooled,,Basilar Tip,609,16,593,True
+development_fold_1,pooled,,Other Posterior Circulation,609,16,593,True
+development_fold_1,pooled,,Aneurysm Present,609,260,349,True
+development_fold_1,modality,CTA,Left Infraclinoid Internal Carotid Artery,253,5,248,True
+development_fold_1,modality,CTA,Right Infraclinoid Internal Carotid Artery,253,6,247,True
+development_fold_1,modality,CTA,Left Supraclinoid Internal Carotid Artery,253,20,233,True
+development_fold_1,modality,CTA,Right Supraclinoid Internal Carotid Artery,253,14,239,True
+development_fold_1,modality,CTA,Left Middle Cerebral Artery,253,18,235,True
+development_fold_1,modality,CTA,Right Middle Cerebral Artery,253,23,230,True
+development_fold_1,modality,CTA,Anterior Communicating Artery,253,33,220,True
+development_fold_1,modality,CTA,Left Anterior Cerebral Artery,253,4,249,True
+development_fold_1,modality,CTA,Right Anterior Cerebral Artery,253,5,248,True
+development_fold_1,modality,CTA,Left Posterior Communicating Artery,253,8,245,True
+development_fold_1,modality,CTA,Right Posterior Communicating Artery,253,11,242,True
+development_fold_1,modality,CTA,Basilar Tip,253,10,243,True
+development_fold_1,modality,CTA,Other Posterior Circulation,253,9,244,True
+development_fold_1,modality,CTA,Aneurysm Present,253,136,117,True
+development_fold_1,modality,MRA,Left Infraclinoid Internal Carotid Artery,175,5,170,True
+development_fold_1,modality,MRA,Right Infraclinoid Internal Carotid Artery,175,5,170,True
+development_fold_1,modality,MRA,Left Supraclinoid Internal Carotid Artery,175,18,157,True
+development_fold_1,modality,MRA,Right Supraclinoid Internal Carotid Artery,175,17,158,True
+development_fold_1,modality,MRA,Left Middle Cerebral Artery,175,8,167,True
+development_fold_1,modality,MRA,Right Middle Cerebral Artery,175,11,164,True
+development_fold_1,modality,MRA,Anterior Communicating Artery,175,11,164,True
+development_fold_1,modality,MRA,Left Anterior Cerebral Artery,175,1,174,True
+development_fold_1,modality,MRA,Right Anterior Cerebral Artery,175,1,174,True
+development_fold_1,modality,MRA,Left Posterior Communicating Artery,175,2,173,True
+development_fold_1,modality,MRA,Right Posterior Communicating Artery,175,3,172,True
+development_fold_1,modality,MRA,Basilar Tip,175,4,171,True
+development_fold_1,modality,MRA,Other Posterior Circulation,175,3,172,True
+development_fold_1,modality,MRA,Aneurysm Present,175,78,97,True
+development_fold_1,modality,MRI T1post,Left Infraclinoid Internal Carotid Artery,43,0,43,False
+development_fold_1,modality,MRI T1post,Right Infraclinoid Internal Carotid Artery,43,0,43,False
+development_fold_1,modality,MRI T1post,Left Supraclinoid Internal Carotid Artery,43,2,41,True
+development_fold_1,modality,MRI T1post,Right Supraclinoid Internal Carotid Artery,43,2,41,True
+development_fold_1,modality,MRI T1post,Left Middle Cerebral Artery,43,1,42,True
+development_fold_1,modality,MRI T1post,Right Middle Cerebral Artery,43,1,42,True
+development_fold_1,modality,MRI T1post,Anterior Communicating Artery,43,2,41,True
+development_fold_1,modality,MRI T1post,Left Anterior Cerebral Artery,43,0,43,False
+development_fold_1,modality,MRI T1post,Right Anterior Cerebral Artery,43,1,42,True
+development_fold_1,modality,MRI T1post,Left Posterior Communicating Artery,43,1,42,True
+development_fold_1,modality,MRI T1post,Right Posterior Communicating Artery,43,1,42,True
+development_fold_1,modality,MRI T1post,Basilar Tip,43,0,43,False
+development_fold_1,modality,MRI T1post,Other Posterior Circulation,43,1,42,True
+development_fold_1,modality,MRI T1post,Aneurysm Present,43,10,33,True
+development_fold_1,modality,MRI T2,Left Infraclinoid Internal Carotid Artery,138,1,137,True
+development_fold_1,modality,MRI T2,Right Infraclinoid Internal Carotid Artery,138,2,136,True
+development_fold_1,modality,MRI T2,Left Supraclinoid Internal Carotid Artery,138,6,132,True
+development_fold_1,modality,MRI T2,Right Supraclinoid Internal Carotid Artery,138,6,132,True
+development_fold_1,modality,MRI T2,Left Middle Cerebral Artery,138,4,134,True
+development_fold_1,modality,MRI T2,Right Middle Cerebral Artery,138,6,132,True
+development_fold_1,modality,MRI T2,Anterior Communicating Artery,138,5,133,True
+development_fold_1,modality,MRI T2,Left Anterior Cerebral Artery,138,1,137,True
+development_fold_1,modality,MRI T2,Right Anterior Cerebral Artery,138,1,137,True
+development_fold_1,modality,MRI T2,Left Posterior Communicating Artery,138,1,137,True
+development_fold_1,modality,MRI T2,Right Posterior Communicating Artery,138,0,138,False
+development_fold_1,modality,MRI T2,Basilar Tip,138,2,136,True
+development_fold_1,modality,MRI T2,Other Posterior Circulation,138,3,135,True
+development_fold_1,modality,MRI T2,Aneurysm Present,138,36,102,True
+development_fold_2,pooled,,Left Infraclinoid Internal Carotid Artery,609,11,598,True
+development_fold_2,pooled,,Right Infraclinoid Internal Carotid Artery,609,14,595,True
+development_fold_2,pooled,,Left Supraclinoid Internal Carotid Artery,609,47,562,True
+development_fold_2,pooled,,Right Supraclinoid Internal Carotid Artery,609,39,570,True
+development_fold_2,pooled,,Left Middle Cerebral Artery,609,31,578,True
+development_fold_2,pooled,,Right Middle Cerebral Artery,609,41,568,True
+development_fold_2,pooled,,Anterior Communicating Artery,609,50,559,True
+development_fold_2,pooled,,Left Anterior Cerebral Artery,609,7,602,True
+development_fold_2,pooled,,Right Anterior Cerebral Artery,609,8,601,True
+development_fold_2,pooled,,Left Posterior Communicating Artery,609,12,597,True
+development_fold_2,pooled,,Right Posterior Communicating Artery,609,14,595,True
+development_fold_2,pooled,,Basilar Tip,609,15,594,True
+development_fold_2,pooled,,Other Posterior Circulation,609,16,593,True
+development_fold_2,pooled,,Aneurysm Present,609,260,349,True
+development_fold_2,modality,CTA,Left Infraclinoid Internal Carotid Artery,254,5,249,True
+development_fold_2,modality,CTA,Right Infraclinoid Internal Carotid Artery,254,6,248,True
+development_fold_2,modality,CTA,Left Supraclinoid Internal Carotid Artery,254,20,234,True
+development_fold_2,modality,CTA,Right Supraclinoid Internal Carotid Artery,254,15,239,True
+development_fold_2,modality,CTA,Left Middle Cerebral Artery,254,19,235,True
+development_fold_2,modality,CTA,Right Middle Cerebral Artery,254,22,232,True
+development_fold_2,modality,CTA,Anterior Communicating Artery,254,32,222,True
+development_fold_2,modality,CTA,Left Anterior Cerebral Artery,254,5,249,True
+development_fold_2,modality,CTA,Right Anterior Cerebral Artery,254,5,249,True
+development_fold_2,modality,CTA,Left Posterior Communicating Artery,254,8,246,True
+development_fold_2,modality,CTA,Right Posterior Communicating Artery,254,10,244,True
+development_fold_2,modality,CTA,Basilar Tip,254,9,245,True
+development_fold_2,modality,CTA,Other Posterior Circulation,254,9,245,True
+development_fold_2,modality,CTA,Aneurysm Present,254,137,117,True
+development_fold_2,modality,MRA,Left Infraclinoid Internal Carotid Artery,175,4,171,True
+development_fold_2,modality,MRA,Right Infraclinoid Internal Carotid Artery,175,6,169,True
+development_fold_2,modality,MRA,Left Supraclinoid Internal Carotid Artery,175,18,157,True
+development_fold_2,modality,MRA,Right Supraclinoid Internal Carotid Artery,175,17,158,True
+development_fold_2,modality,MRA,Left Middle Cerebral Artery,175,8,167,True
+development_fold_2,modality,MRA,Right Middle Cerebral Artery,175,11,164,True
+development_fold_2,modality,MRA,Anterior Communicating Artery,175,11,164,True
+development_fold_2,modality,MRA,Left Anterior Cerebral Artery,175,1,174,True
+development_fold_2,modality,MRA,Right Anterior Cerebral Artery,175,2,173,True
+development_fold_2,modality,MRA,Left Posterior Communicating Artery,175,2,173,True
+development_fold_2,modality,MRA,Right Posterior Communicating Artery,175,3,172,True
+development_fold_2,modality,MRA,Basilar Tip,175,3,172,True
+development_fold_2,modality,MRA,Other Posterior Circulation,175,4,171,True
+development_fold_2,modality,MRA,Aneurysm Present,175,78,97,True
+development_fold_2,modality,MRI T1post,Left Infraclinoid Internal Carotid Artery,43,0,43,False
+development_fold_2,modality,MRI T1post,Right Infraclinoid Internal Carotid Artery,43,1,42,True
+development_fold_2,modality,MRI T1post,Left Supraclinoid Internal Carotid Artery,43,2,41,True
+development_fold_2,modality,MRI T1post,Right Supraclinoid Internal Carotid Artery,43,2,41,True
+development_fold_2,modality,MRI T1post,Left Middle Cerebral Artery,43,1,42,True
+development_fold_2,modality,MRI T1post,Right Middle Cerebral Artery,43,2,41,True
+development_fold_2,modality,MRI T1post,Anterior Communicating Artery,43,1,42,True
+development_fold_2,modality,MRI T1post,Left Anterior Cerebral Artery,43,0,43,False
+development_fold_2,modality,MRI T1post,Right Anterior Cerebral Artery,43,0,43,False
+development_fold_2,modality,MRI T1post,Left Posterior Communicating Artery,43,1,42,True
+development_fold_2,modality,MRI T1post,Right Posterior Communicating Artery,43,1,42,True
+development_fold_2,modality,MRI T1post,Basilar Tip,43,0,43,False
+development_fold_2,modality,MRI T1post,Other Posterior Circulation,43,1,42,True
+development_fold_2,modality,MRI T1post,Aneurysm Present,43,10,33,True
+development_fold_2,modality,MRI T2,Left Infraclinoid Internal Carotid Artery,137,2,135,True
+development_fold_2,modality,MRI T2,Right Infraclinoid Internal Carotid Artery,137,1,136,True
+development_fold_2,modality,MRI T2,Left Supraclinoid Internal Carotid Artery,137,7,130,True
+development_fold_2,modality,MRI T2,Right Supraclinoid Internal Carotid Artery,137,5,132,True
+development_fold_2,modality,MRI T2,Left Middle Cerebral Artery,137,3,134,True
+development_fold_2,modality,MRI T2,Right Middle Cerebral Artery,137,6,131,True
+development_fold_2,modality,MRI T2,Anterior Communicating Artery,137,6,131,True
+development_fold_2,modality,MRI T2,Left Anterior Cerebral Artery,137,1,136,True
+development_fold_2,modality,MRI T2,Right Anterior Cerebral Artery,137,1,136,True
+development_fold_2,modality,MRI T2,Left Posterior Communicating Artery,137,1,136,True
+development_fold_2,modality,MRI T2,Right Posterior Communicating Artery,137,0,137,False
+development_fold_2,modality,MRI T2,Basilar Tip,137,3,134,True
+development_fold_2,modality,MRI T2,Other Posterior Circulation,137,2,135,True
+development_fold_2,modality,MRI T2,Aneurysm Present,137,35,102,True
+development_fold_3,pooled,,Left Infraclinoid Internal Carotid Artery,609,10,599,True
+development_fold_3,pooled,,Right Infraclinoid Internal Carotid Artery,609,14,595,True
+development_fold_3,pooled,,Left Supraclinoid Internal Carotid Artery,609,46,563,True
+development_fold_3,pooled,,Right Supraclinoid Internal Carotid Artery,609,39,570,True
+development_fold_3,pooled,,Left Middle Cerebral Artery,609,31,578,True
+development_fold_3,pooled,,Right Middle Cerebral Artery,609,41,568,True
+development_fold_3,pooled,,Anterior Communicating Artery,609,52,557,True
+development_fold_3,pooled,,Left Anterior Cerebral Artery,609,7,602,True
+development_fold_3,pooled,,Right Anterior Cerebral Artery,609,8,601,True
+development_fold_3,pooled,,Left Posterior Communicating Artery,609,12,597,True
+development_fold_3,pooled,,Right Posterior Communicating Artery,609,14,595,True
+development_fold_3,pooled,,Basilar Tip,609,15,594,True
+development_fold_3,pooled,,Other Posterior Circulation,609,15,594,True
+development_fold_3,pooled,,Aneurysm Present,609,260,349,True
+development_fold_3,modality,CTA,Left Infraclinoid Internal Carotid Artery,253,4,249,True
+development_fold_3,modality,CTA,Right Infraclinoid Internal Carotid Artery,253,7,246,True
+development_fold_3,modality,CTA,Left Supraclinoid Internal Carotid Artery,253,20,233,True
+development_fold_3,modality,CTA,Right Supraclinoid Internal Carotid Artery,253,15,238,True
+development_fold_3,modality,CTA,Left Middle Cerebral Artery,253,18,235,True
+development_fold_3,modality,CTA,Right Middle Cerebral Artery,253,22,231,True
+development_fold_3,modality,CTA,Anterior Communicating Artery,253,33,220,True
+development_fold_3,modality,CTA,Left Anterior Cerebral Artery,253,5,248,True
+development_fold_3,modality,CTA,Right Anterior Cerebral Artery,253,5,248,True
+development_fold_3,modality,CTA,Left Posterior Communicating Artery,253,9,244,True
+development_fold_3,modality,CTA,Right Posterior Communicating Artery,253,10,243,True
+development_fold_3,modality,CTA,Basilar Tip,253,9,244,True
+development_fold_3,modality,CTA,Other Posterior Circulation,253,9,244,True
+development_fold_3,modality,CTA,Aneurysm Present,253,136,117,True
+development_fold_3,modality,MRA,Left Infraclinoid Internal Carotid Artery,175,4,171,True
+development_fold_3,modality,MRA,Right Infraclinoid Internal Carotid Artery,175,5,170,True
+development_fold_3,modality,MRA,Left Supraclinoid Internal Carotid Artery,175,17,158,True
+development_fold_3,modality,MRA,Right Supraclinoid Internal Carotid Artery,175,17,158,True
+development_fold_3,modality,MRA,Left Middle Cerebral Artery,175,8,167,True
+development_fold_3,modality,MRA,Right Middle Cerebral Artery,175,12,163,True
+development_fold_3,modality,MRA,Anterior Communicating Artery,175,12,163,True
+development_fold_3,modality,MRA,Left Anterior Cerebral Artery,175,1,174,True
+development_fold_3,modality,MRA,Right Anterior Cerebral Artery,175,2,173,True
+development_fold_3,modality,MRA,Left Posterior Communicating Artery,175,1,174,True
+development_fold_3,modality,MRA,Right Posterior Communicating Artery,175,3,172,True
+development_fold_3,modality,MRA,Basilar Tip,175,3,172,True
+development_fold_3,modality,MRA,Other Posterior Circulation,175,3,172,True
+development_fold_3,modality,MRA,Aneurysm Present,175,78,97,True
+development_fold_3,modality,MRI T1post,Left Infraclinoid Internal Carotid Artery,43,1,42,True
+development_fold_3,modality,MRI T1post,Right Infraclinoid Internal Carotid Artery,43,0,43,False
+development_fold_3,modality,MRI T1post,Left Supraclinoid Internal Carotid Artery,43,2,41,True
+development_fold_3,modality,MRI T1post,Right Supraclinoid Internal Carotid Artery,43,1,42,True
+development_fold_3,modality,MRI T1post,Left Middle Cerebral Artery,43,1,42,True
+development_fold_3,modality,MRI T1post,Right Middle Cerebral Artery,43,1,42,True
+development_fold_3,modality,MRI T1post,Anterior Communicating Artery,43,1,42,True
+development_fold_3,modality,MRI T1post,Left Anterior Cerebral Artery,43,1,42,True
+development_fold_3,modality,MRI T1post,Right Anterior Cerebral Artery,43,0,43,False
+development_fold_3,modality,MRI T1post,Left Posterior Communicating Artery,43,1,42,True
+development_fold_3,modality,MRI T1post,Right Posterior Communicating Artery,43,0,43,False
+development_fold_3,modality,MRI T1post,Basilar Tip,43,1,42,True
+development_fold_3,modality,MRI T1post,Other Posterior Circulation,43,1,42,True
+development_fold_3,modality,MRI T1post,Aneurysm Present,43,11,32,True
+development_fold_3,modality,MRI T2,Left Infraclinoid Internal Carotid Artery,138,1,137,True
+development_fold_3,modality,MRI T2,Right Infraclinoid Internal Carotid Artery,138,2,136,True
+development_fold_3,modality,MRI T2,Left Supraclinoid Internal Carotid Artery,138,7,131,True
+development_fold_3,modality,MRI T2,Right Supraclinoid Internal Carotid Artery,138,6,132,True
+development_fold_3,modality,MRI T2,Left Middle Cerebral Artery,138,4,134,True
+development_fold_3,modality,MRI T2,Right Middle Cerebral Artery,138,6,132,True
+development_fold_3,modality,MRI T2,Anterior Communicating Artery,138,6,132,True
+development_fold_3,modality,MRI T2,Left Anterior Cerebral Artery,138,0,138,False
+development_fold_3,modality,MRI T2,Right Anterior Cerebral Artery,138,1,137,True
+development_fold_3,modality,MRI T2,Left Posterior Communicating Artery,138,1,137,True
+development_fold_3,modality,MRI T2,Right Posterior Communicating Artery,138,1,137,True
+development_fold_3,modality,MRI T2,Basilar Tip,138,2,136,True
+development_fold_3,modality,MRI T2,Other Posterior Circulation,138,2,136,True
+development_fold_3,modality,MRI T2,Aneurysm Present,138,35,103,True
+development_fold_4,pooled,,Left Infraclinoid Internal Carotid Artery,609,11,598,True
+development_fold_4,pooled,,Right Infraclinoid Internal Carotid Artery,609,14,595,True
+development_fold_4,pooled,,Left Supraclinoid Internal Carotid Artery,609,46,563,True
+development_fold_4,pooled,,Right Supraclinoid Internal Carotid Artery,609,39,570,True
+development_fold_4,pooled,,Left Middle Cerebral Artery,609,30,579,True
+development_fold_4,pooled,,Right Middle Cerebral Artery,609,42,567,True
+development_fold_4,pooled,,Anterior Communicating Artery,609,51,558,True
+development_fold_4,pooled,,Left Anterior Cerebral Artery,609,6,603,True
+development_fold_4,pooled,,Right Anterior Cerebral Artery,609,8,601,True
+development_fold_4,pooled,,Left Posterior Communicating Artery,609,12,597,True
+development_fold_4,pooled,,Right Posterior Communicating Artery,609,14,595,True
+development_fold_4,pooled,,Basilar Tip,609,15,594,True
+development_fold_4,pooled,,Other Posterior Circulation,609,16,593,True
+development_fold_4,pooled,,Aneurysm Present,609,261,348,True
+development_fold_4,modality,CTA,Left Infraclinoid Internal Carotid Artery,253,4,249,True
+development_fold_4,modality,CTA,Right Infraclinoid Internal Carotid Artery,253,7,246,True
+development_fold_4,modality,CTA,Left Supraclinoid Internal Carotid Artery,253,20,233,True
+development_fold_4,modality,CTA,Right Supraclinoid Internal Carotid Artery,253,14,239,True
+development_fold_4,modality,CTA,Left Middle Cerebral Artery,253,18,235,True
+development_fold_4,modality,CTA,Right Middle Cerebral Artery,253,23,230,True
+development_fold_4,modality,CTA,Anterior Communicating Artery,253,33,220,True
+development_fold_4,modality,CTA,Left Anterior Cerebral Artery,253,4,249,True
+development_fold_4,modality,CTA,Right Anterior Cerebral Artery,253,5,248,True
+development_fold_4,modality,CTA,Left Posterior Communicating Artery,253,9,244,True
+development_fold_4,modality,CTA,Right Posterior Communicating Artery,253,11,242,True
+development_fold_4,modality,CTA,Basilar Tip,253,9,244,True
+development_fold_4,modality,CTA,Other Posterior Circulation,253,9,244,True
+development_fold_4,modality,CTA,Aneurysm Present,253,136,117,True
+development_fold_4,modality,MRA,Left Infraclinoid Internal Carotid Artery,176,4,172,True
+development_fold_4,modality,MRA,Right Infraclinoid Internal Carotid Artery,176,5,171,True
+development_fold_4,modality,MRA,Left Supraclinoid Internal Carotid Artery,176,17,159,True
+development_fold_4,modality,MRA,Right Supraclinoid Internal Carotid Artery,176,17,159,True
+development_fold_4,modality,MRA,Left Middle Cerebral Artery,176,8,168,True
+development_fold_4,modality,MRA,Right Middle Cerebral Artery,176,12,164,True
+development_fold_4,modality,MRA,Anterior Communicating Artery,176,11,165,True
+development_fold_4,modality,MRA,Left Anterior Cerebral Artery,176,1,175,True
+development_fold_4,modality,MRA,Right Anterior Cerebral Artery,176,2,174,True
+development_fold_4,modality,MRA,Left Posterior Communicating Artery,176,2,174,True
+development_fold_4,modality,MRA,Right Posterior Communicating Artery,176,2,174,True
+development_fold_4,modality,MRA,Basilar Tip,176,3,173,True
+development_fold_4,modality,MRA,Other Posterior Circulation,176,4,172,True
+development_fold_4,modality,MRA,Aneurysm Present,176,77,99,True
+development_fold_4,modality,MRI T1post,Left Infraclinoid Internal Carotid Artery,42,1,41,True
+development_fold_4,modality,MRI T1post,Right Infraclinoid Internal Carotid Artery,42,0,42,False
+development_fold_4,modality,MRI T1post,Left Supraclinoid Internal Carotid Artery,42,2,40,True
+development_fold_4,modality,MRI T1post,Right Supraclinoid Internal Carotid Artery,42,2,40,True
+development_fold_4,modality,MRI T1post,Left Middle Cerebral Artery,42,1,41,True
+development_fold_4,modality,MRI T1post,Right Middle Cerebral Artery,42,1,41,True
+development_fold_4,modality,MRI T1post,Anterior Communicating Artery,42,1,41,True
+development_fold_4,modality,MRI T1post,Left Anterior Cerebral Artery,42,1,41,True
+development_fold_4,modality,MRI T1post,Right Anterior Cerebral Artery,42,0,42,False
+development_fold_4,modality,MRI T1post,Left Posterior Communicating Artery,42,0,42,False
+development_fold_4,modality,MRI T1post,Right Posterior Communicating Artery,42,0,42,False
+development_fold_4,modality,MRI T1post,Basilar Tip,42,1,41,True
+development_fold_4,modality,MRI T1post,Other Posterior Circulation,42,1,41,True
+development_fold_4,modality,MRI T1post,Aneurysm Present,42,11,31,True
+development_fold_4,modality,MRI T2,Left Infraclinoid Internal Carotid Artery,138,2,136,True
+development_fold_4,modality,MRI T2,Right Infraclinoid Internal Carotid Artery,138,2,136,True
+development_fold_4,modality,MRI T2,Left Supraclinoid Internal Carotid Artery,138,7,131,True
+development_fold_4,modality,MRI T2,Right Supraclinoid Internal Carotid Artery,138,6,132,True
+development_fold_4,modality,MRI T2,Left Middle Cerebral Artery,138,3,135,True
+development_fold_4,modality,MRI T2,Right Middle Cerebral Artery,138,6,132,True
+development_fold_4,modality,MRI T2,Anterior Communicating Artery,138,6,132,True
+development_fold_4,modality,MRI T2,Left Anterior Cerebral Artery,138,0,138,False
+development_fold_4,modality,MRI T2,Right Anterior Cerebral Artery,138,1,137,True
+development_fold_4,modality,MRI T2,Left Posterior Communicating Artery,138,1,137,True
+development_fold_4,modality,MRI T2,Right Posterior Communicating Artery,138,1,137,True
+development_fold_4,modality,MRI T2,Basilar Tip,138,2,136,True
+development_fold_4,modality,MRI T2,Other Posterior Circulation,138,2,136,True
+development_fold_4,modality,MRI T2,Aneurysm Present,138,37,101,True
+development_fold_5,pooled,,Left Infraclinoid Internal Carotid Artery,608,11,597,True
+development_fold_5,pooled,,Right Infraclinoid Internal Carotid Artery,608,14,594,True
+development_fold_5,pooled,,Left Supraclinoid Internal Carotid Artery,608,47,561,True
+development_fold_5,pooled,,Right Supraclinoid Internal Carotid Artery,608,40,568,True
+development_fold_5,pooled,,Left Middle Cerebral Artery,608,31,577,True
+development_fold_5,pooled,,Right Middle Cerebral Artery,608,41,567,True
+development_fold_5,pooled,,Anterior Communicating Artery,608,51,557,True
+development_fold_5,pooled,,Left Anterior Cerebral Artery,608,6,602,True
+development_fold_5,pooled,,Right Anterior Cerebral Artery,608,8,600,True
+development_fold_5,pooled,,Left Posterior Communicating Artery,608,12,596,True
+development_fold_5,pooled,,Right Posterior Communicating Artery,608,14,594,True
+development_fold_5,pooled,,Basilar Tip,608,15,593,True
+development_fold_5,pooled,,Other Posterior Circulation,608,16,592,True
+development_fold_5,pooled,,Aneurysm Present,608,260,348,True
+development_fold_5,modality,CTA,Left Infraclinoid Internal Carotid Artery,252,5,247,True
+development_fold_5,modality,CTA,Right Infraclinoid Internal Carotid Artery,252,6,246,True
+development_fold_5,modality,CTA,Left Supraclinoid Internal Carotid Artery,252,21,231,True
+development_fold_5,modality,CTA,Right Supraclinoid Internal Carotid Artery,252,15,237,True
+development_fold_5,modality,CTA,Left Middle Cerebral Artery,252,19,233,True
+development_fold_5,modality,CTA,Right Middle Cerebral Artery,252,22,230,True
+development_fold_5,modality,CTA,Anterior Communicating Artery,252,32,220,True
+development_fold_5,modality,CTA,Left Anterior Cerebral Artery,252,4,248,True
+development_fold_5,modality,CTA,Right Anterior Cerebral Artery,252,5,247,True
+development_fold_5,modality,CTA,Left Posterior Communicating Artery,252,9,243,True
+development_fold_5,modality,CTA,Right Posterior Communicating Artery,252,10,242,True
+development_fold_5,modality,CTA,Basilar Tip,252,9,243,True
+development_fold_5,modality,CTA,Other Posterior Circulation,252,9,243,True
+development_fold_5,modality,CTA,Aneurysm Present,252,135,117,True
+development_fold_5,modality,MRA,Left Infraclinoid Internal Carotid Artery,176,5,171,True
+development_fold_5,modality,MRA,Right Infraclinoid Internal Carotid Artery,176,5,171,True
+development_fold_5,modality,MRA,Left Supraclinoid Internal Carotid Artery,176,17,159,True
+development_fold_5,modality,MRA,Right Supraclinoid Internal Carotid Artery,176,18,158,True
+development_fold_5,modality,MRA,Left Middle Cerebral Artery,176,7,169,True
+development_fold_5,modality,MRA,Right Middle Cerebral Artery,176,11,165,True
+development_fold_5,modality,MRA,Anterior Communicating Artery,176,12,164,True
+development_fold_5,modality,MRA,Left Anterior Cerebral Artery,176,2,174,True
+development_fold_5,modality,MRA,Right Anterior Cerebral Artery,176,1,175,True
+development_fold_5,modality,MRA,Left Posterior Communicating Artery,176,2,174,True
+development_fold_5,modality,MRA,Right Posterior Communicating Artery,176,3,173,True
+development_fold_5,modality,MRA,Basilar Tip,176,4,172,True
+development_fold_5,modality,MRA,Other Posterior Circulation,176,3,173,True
+development_fold_5,modality,MRA,Aneurysm Present,176,77,99,True
+development_fold_5,modality,MRI T1post,Left Infraclinoid Internal Carotid Artery,42,0,42,False
+development_fold_5,modality,MRI T1post,Right Infraclinoid Internal Carotid Artery,42,1,41,True
+development_fold_5,modality,MRI T1post,Left Supraclinoid Internal Carotid Artery,42,2,40,True
+development_fold_5,modality,MRI T1post,Right Supraclinoid Internal Carotid Artery,42,1,41,True
+development_fold_5,modality,MRI T1post,Left Middle Cerebral Artery,42,1,41,True
+development_fold_5,modality,MRI T1post,Right Middle Cerebral Artery,42,2,40,True
+development_fold_5,modality,MRI T1post,Anterior Communicating Artery,42,1,41,True
+development_fold_5,modality,MRI T1post,Left Anterior Cerebral Artery,42,0,42,False
+development_fold_5,modality,MRI T1post,Right Anterior Cerebral Artery,42,1,41,True
+development_fold_5,modality,MRI T1post,Left Posterior Communicating Artery,42,0,42,False
+development_fold_5,modality,MRI T1post,Right Posterior Communicating Artery,42,0,42,False
+development_fold_5,modality,MRI T1post,Basilar Tip,42,0,42,False
+development_fold_5,modality,MRI T1post,Other Posterior Circulation,42,2,40,True
+development_fold_5,modality,MRI T1post,Aneurysm Present,42,10,32,True
+development_fold_5,modality,MRI T2,Left Infraclinoid Internal Carotid Artery,138,1,137,True
+development_fold_5,modality,MRI T2,Right Infraclinoid Internal Carotid Artery,138,2,136,True
+development_fold_5,modality,MRI T2,Left Supraclinoid Internal Carotid Artery,138,7,131,True
+development_fold_5,modality,MRI T2,Right Supraclinoid Internal Carotid Artery,138,6,132,True
+development_fold_5,modality,MRI T2,Left Middle Cerebral Artery,138,4,134,True
+development_fold_5,modality,MRI T2,Right Middle Cerebral Artery,138,6,132,True
+development_fold_5,modality,MRI T2,Anterior Communicating Artery,138,6,132,True
+development_fold_5,modality,MRI T2,Left Anterior Cerebral Artery,138,0,138,False
+development_fold_5,modality,MRI T2,Right Anterior Cerebral Artery,138,1,137,True
+development_fold_5,modality,MRI T2,Left Posterior Communicating Artery,138,1,137,True
+development_fold_5,modality,MRI T2,Right Posterior Communicating Artery,138,1,137,True
+development_fold_5,modality,MRI T2,Basilar Tip,138,2,136,True
+development_fold_5,modality,MRI T2,Other Posterior Circulation,138,2,136,True
+development_fold_5,modality,MRI T2,Aneurysm Present,138,38,100,True

@@ -1,0 +1,27 @@
+# Core scientific computing
+numpy
+pandas
+scipy
+scikit-learn
+
+# Medical imaging
+pydicom
+
+# Deep learning
+torch
+timm
+
+# Visualization
+matplotlib
+
+# Parallel processing and system monitoring
+joblib
+psutil
+
+# Optional backup and network operations
+requests
+
+# Notebook environment
+ipython
+jupyter
+nbformat

@@ -1,0 +1,28 @@
+{
+  "source_identity": {
+    "experiment_id": "rsna-acr-001",
+    "manifest_sha256": "39bc1a7aa1e5e52e059004249223e8ff048fe5a0c3196a3a83860c1802fdd0bf",
+    "policy_sha256": "7e43471da6fe1c182196f05f5c44d30362af7f8c5e3b9363dab617bc23d2a349"
+  },
+  "original_development_series": 3044,
+  "included_series": 3034,
+  "excluded_series": 10,
+  "verified_mounted_batches": 114,
+  "fold_counts": {
+    "1": 607,
+    "2": 607,
+    "3": 608,
+    "4": 605,
+    "5": 607
+  },
+  "exclusions_by_modality": {
+    "CTA": 1,
+    "MRA": 8,
+    "MRI T1post": 1
+  },
+  "recovery_report_sha256": "7429f364786306742ee7f3c8d47702ce0f5e3781c1074adf5a9f2507289767ae",
+  "files_sha256": {
+    "development_manifest_final.csv": "3f7d636e6d80d2eee48b6bb7493207853e6949908766f7553bc3481c20f44a9e",
+    "development_qc_exclusions.csv": "8b386a79e34cba768b760d4d74ddc7d2b9dc535bec9f39c0f59d69083c489be6"
+  }
+}

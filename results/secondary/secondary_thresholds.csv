@@ -1,0 +1,141 @@
+model,method,label,threshold,calibration_positive
+volumetric_transformer,fixed_0_5,Left Infraclinoid Internal Carotid Artery,0.5,12
+volumetric_transformer,fixed_0_5,Right Infraclinoid Internal Carotid Artery,0.5,14
+volumetric_transformer,fixed_0_5,Left Supraclinoid Internal Carotid Artery,0.5,48
+volumetric_transformer,fixed_0_5,Right Supraclinoid Internal Carotid Artery,0.5,41
+volumetric_transformer,fixed_0_5,Left Middle Cerebral Artery,0.5,33
+volumetric_transformer,fixed_0_5,Right Middle Cerebral Artery,0.5,44
+volumetric_transformer,fixed_0_5,Anterior Communicating Artery,0.5,53
+volumetric_transformer,fixed_0_5,Left Anterior Cerebral Artery,0.5,7
+volumetric_transformer,fixed_0_5,Right Anterior Cerebral Artery,0.5,8
+volumetric_transformer,fixed_0_5,Left Posterior Communicating Artery,0.5,12
+volumetric_transformer,fixed_0_5,Right Posterior Communicating Artery,0.5,14
+volumetric_transformer,fixed_0_5,Basilar Tip,0.5,17
+volumetric_transformer,fixed_0_5,Other Posterior Circulation,0.5,17
+volumetric_transformer,fixed_0_5,Aneurysm Present,0.5,277
+volumetric_transformer,all_positive,Left Infraclinoid Internal Carotid Artery,0.0,12
+volumetric_transformer,all_positive,Right Infraclinoid Internal Carotid Artery,0.0,14
+volumetric_transformer,all_positive,Left Supraclinoid Internal Carotid Artery,0.0,48
+volumetric_transformer,all_positive,Right Supraclinoid Internal Carotid Artery,0.0,41
+volumetric_transformer,all_positive,Left Middle Cerebral Artery,0.0,33
+volumetric_transformer,all_positive,Right Middle Cerebral Artery,0.0,44
+volumetric_transformer,all_positive,Anterior Communicating Artery,0.0,53
+volumetric_transformer,all_positive,Left Anterior Cerebral Artery,0.0,7
+volumetric_transformer,all_positive,Right Anterior Cerebral Artery,0.0,8
+volumetric_transformer,all_positive,Left Posterior Communicating Artery,0.0,12
+volumetric_transformer,all_positive,Right Posterior Communicating Artery,0.0,14
+volumetric_transformer,all_positive,Basilar Tip,0.0,17
+volumetric_transformer,all_positive,Other Posterior Circulation,0.0,17
+volumetric_transformer,all_positive,Aneurysm Present,0.0,277
+volumetric_transformer,prevalence_matched,Left Infraclinoid Internal Carotid Artery,0.5975367887281925,12
+volumetric_transformer,prevalence_matched,Right Infraclinoid Internal Carotid Artery,0.5207057423122098,14
+volumetric_transformer,prevalence_matched,Left Supraclinoid Internal Carotid Artery,0.5241307677315834,48
+volumetric_transformer,prevalence_matched,Right Supraclinoid Internal Carotid Artery,0.5629607413237181,41
+volumetric_transformer,prevalence_matched,Left Middle Cerebral Artery,0.6311038733167235,33
+volumetric_transformer,prevalence_matched,Right Middle Cerebral Artery,0.5385091109202241,44
+volumetric_transformer,prevalence_matched,Anterior Communicating Artery,0.6602706212261911,53
+volumetric_transformer,prevalence_matched,Left Anterior Cerebral Artery,0.6635095172484192,7
+volumetric_transformer,prevalence_matched,Right Anterior Cerebral Artery,0.6056906283793533,8
+volumetric_transformer,prevalence_matched,Left Posterior Communicating Artery,0.6139466669550951,12
+volumetric_transformer,prevalence_matched,Right Posterior Communicating Artery,0.6664552344521442,14
+volumetric_transformer,prevalence_matched,Basilar Tip,0.5603980705766369,17
+volumetric_transformer,prevalence_matched,Other Posterior Circulation,0.6527154750857304,17
+volumetric_transformer,prevalence_matched,Aneurysm Present,0.5162692834876464,277
+volumetric_transformer,per_label_f1,Left Infraclinoid Internal Carotid Artery,0.5882682566965017,12
+volumetric_transformer,per_label_f1,Right Infraclinoid Internal Carotid Artery,0.5184378262489431,14
+volumetric_transformer,per_label_f1,Left Supraclinoid Internal Carotid Artery,0.5084748778555781,48
+volumetric_transformer,per_label_f1,Right Supraclinoid Internal Carotid Artery,0.4667580165950679,41
+volumetric_transformer,per_label_f1,Left Middle Cerebral Artery,0.49444035644957046,33
+volumetric_transformer,per_label_f1,Right Middle Cerebral Artery,0.5146653932734944,44
+volumetric_transformer,per_label_f1,Anterior Communicating Artery,0.6077261429510468,53
+volumetric_transformer,per_label_f1,Left Anterior Cerebral Artery,0.45669207244013177,7
+volumetric_transformer,per_label_f1,Right Anterior Cerebral Artery,0.605394529282629,8
+volumetric_transformer,per_label_f1,Left Posterior Communicating Artery,0.6176418095499036,12
+volumetric_transformer,per_label_f1,Right Posterior Communicating Artery,0.6609116514202653,14
+volumetric_transformer,per_label_f1,Basilar Tip,0.5569030350086996,17
+volumetric_transformer,per_label_f1,Other Posterior Circulation,0.6540084917072024,17
+volumetric_transformer,per_label_f1,Aneurysm Present,0.40077725471210535,277
+volumetric_transformer,per_label_youden,Left Infraclinoid Internal Carotid Artery,0.5224385451820592,12
+volumetric_transformer,per_label_youden,Right Infraclinoid Internal Carotid Artery,0.47062755915314974,14
+volumetric_transformer,per_label_youden,Left Supraclinoid Internal Carotid Artery,0.48814158418214904,48
+volumetric_transformer,per_label_youden,Right Supraclinoid Internal Carotid Artery,0.4667580165950679,41
+volumetric_transformer,per_label_youden,Left Middle Cerebral Artery,0.49444035644957046,33
+volumetric_transformer,per_label_youden,Right Middle Cerebral Artery,0.5146653932734944,44
+volumetric_transformer,per_label_youden,Anterior Communicating Artery,0.46430520625770544,53
+volumetric_transformer,per_label_youden,Left Anterior Cerebral Artery,0.45669207244013177,7
+volumetric_transformer,per_label_youden,Right Anterior Cerebral Artery,0.4476883365347972,8
+volumetric_transformer,per_label_youden,Left Posterior Communicating Artery,0.5801134479786244,12
+volumetric_transformer,per_label_youden,Right Posterior Communicating Artery,0.6151012544735932,14
+volumetric_transformer,per_label_youden,Basilar Tip,0.41649685665170955,17
+volumetric_transformer,per_label_youden,Other Posterior Circulation,0.6031075157248297,17
+volumetric_transformer,per_label_youden,Aneurysm Present,0.5984828331618839,277
+volumetric_cnn,fixed_0_5,Left Infraclinoid Internal Carotid Artery,0.5,12
+volumetric_cnn,fixed_0_5,Right Infraclinoid Internal Carotid Artery,0.5,14
+volumetric_cnn,fixed_0_5,Left Supraclinoid Internal Carotid Artery,0.5,48
+volumetric_cnn,fixed_0_5,Right Supraclinoid Internal Carotid Artery,0.5,41
+volumetric_cnn,fixed_0_5,Left Middle Cerebral Artery,0.5,33
+volumetric_cnn,fixed_0_5,Right Middle Cerebral Artery,0.5,44
+volumetric_cnn,fixed_0_5,Anterior Communicating Artery,0.5,53
+volumetric_cnn,fixed_0_5,Left Anterior Cerebral Artery,0.5,7
+volumetric_cnn,fixed_0_5,Right Anterior Cerebral Artery,0.5,8
+volumetric_cnn,fixed_0_5,Left Posterior Communicating Artery,0.5,12
+volumetric_cnn,fixed_0_5,Right Posterior Communicating Artery,0.5,14
+volumetric_cnn,fixed_0_5,Basilar Tip,0.5,17
+volumetric_cnn,fixed_0_5,Other Posterior Circulation,0.5,17
+volumetric_cnn,fixed_0_5,Aneurysm Present,0.5,277
+volumetric_cnn,all_positive,Left Infraclinoid Internal Carotid Artery,0.0,12
+volumetric_cnn,all_positive,Right Infraclinoid Internal Carotid Artery,0.0,14
+volumetric_cnn,all_positive,Left Supraclinoid Internal Carotid Artery,0.0,48
+volumetric_cnn,all_positive,Right Supraclinoid Internal Carotid Artery,0.0,41
+volumetric_cnn,all_positive,Left Middle Cerebral Artery,0.0,33
+volumetric_cnn,all_positive,Right Middle Cerebral Artery,0.0,44
+volumetric_cnn,all_positive,Anterior Communicating Artery,0.0,53
+volumetric_cnn,all_positive,Left Anterior Cerebral Artery,0.0,7
+volumetric_cnn,all_positive,Right Anterior Cerebral Artery,0.0,8
+volumetric_cnn,all_positive,Left Posterior Communicating Artery,0.0,12
+volumetric_cnn,all_positive,Right Posterior Communicating Artery,0.0,14
+volumetric_cnn,all_positive,Basilar Tip,0.0,17
+volumetric_cnn,all_positive,Other Posterior Circulation,0.0,17
+volumetric_cnn,all_positive,Aneurysm Present,0.0,277
+volumetric_cnn,prevalence_matched,Left Infraclinoid Internal Carotid Artery,0.5461421783356534,12
+volumetric_cnn,prevalence_matched,Right Infraclinoid Internal Carotid Artery,0.5096956880425109,14
+volumetric_cnn,prevalence_matched,Left Supraclinoid Internal Carotid Artery,0.5392321570863172,48
+volumetric_cnn,prevalence_matched,Right Supraclinoid Internal Carotid Artery,0.5022015982515213,41
+volumetric_cnn,prevalence_matched,Left Middle Cerebral Artery,0.5603793550701768,33
+volumetric_cnn,prevalence_matched,Right Middle Cerebral Artery,0.5346232078772603,44
+volumetric_cnn,prevalence_matched,Anterior Communicating Artery,0.5779253270666724,53
+volumetric_cnn,prevalence_matched,Left Anterior Cerebral Artery,0.6041214736220326,7
+volumetric_cnn,prevalence_matched,Right Anterior Cerebral Artery,0.6051649123907858,8
+volumetric_cnn,prevalence_matched,Left Posterior Communicating Artery,0.5744549911428697,12
+volumetric_cnn,prevalence_matched,Right Posterior Communicating Artery,0.6046451153005833,14
+volumetric_cnn,prevalence_matched,Basilar Tip,0.5641585338757759,17
+volumetric_cnn,prevalence_matched,Other Posterior Circulation,0.5514780040408511,17
+volumetric_cnn,prevalence_matched,Aneurysm Present,0.4781958949033616,277
+volumetric_cnn,per_label_f1,Left Infraclinoid Internal Carotid Artery,0.54599364862876,12
+volumetric_cnn,per_label_f1,Right Infraclinoid Internal Carotid Artery,0.5108140237007567,14
+volumetric_cnn,per_label_f1,Left Supraclinoid Internal Carotid Artery,0.4360590852245645,48
+volumetric_cnn,per_label_f1,Right Supraclinoid Internal Carotid Artery,0.4914332414541698,41
+volumetric_cnn,per_label_f1,Left Middle Cerebral Artery,0.560022228124827,33
+volumetric_cnn,per_label_f1,Right Middle Cerebral Artery,0.5239981639558058,44
+volumetric_cnn,per_label_f1,Anterior Communicating Artery,0.5540528127098502,53
+volumetric_cnn,per_label_f1,Left Anterior Cerebral Artery,0.5998369657100615,7
+volumetric_cnn,per_label_f1,Right Anterior Cerebral Artery,0.6177407067453236,8
+volumetric_cnn,per_label_f1,Left Posterior Communicating Artery,0.580941264813737,12
+volumetric_cnn,per_label_f1,Right Posterior Communicating Artery,0.5888461336599864,14
+volumetric_cnn,per_label_f1,Basilar Tip,0.5705510812980706,17
+volumetric_cnn,per_label_f1,Other Posterior Circulation,0.5518071236059117,17
+volumetric_cnn,per_label_f1,Aneurysm Present,0.3573282973646285,277
+volumetric_cnn,per_label_youden,Left Infraclinoid Internal Carotid Artery,0.4873382152101138,12
+volumetric_cnn,per_label_youden,Right Infraclinoid Internal Carotid Artery,0.4033196459603445,14
+volumetric_cnn,per_label_youden,Left Supraclinoid Internal Carotid Artery,0.4360590852245645,48
+volumetric_cnn,per_label_youden,Right Supraclinoid Internal Carotid Artery,0.475696105472072,41
+volumetric_cnn,per_label_youden,Left Middle Cerebral Artery,0.48892884857205055,33
+volumetric_cnn,per_label_youden,Right Middle Cerebral Artery,0.5239981639558058,44
+volumetric_cnn,per_label_youden,Anterior Communicating Artery,0.5477490195271392,53
+volumetric_cnn,per_label_youden,Left Anterior Cerebral Artery,0.5980912374734677,7
+volumetric_cnn,per_label_youden,Right Anterior Cerebral Artery,0.4304475343476168,8
+volumetric_cnn,per_label_youden,Left Posterior Communicating Artery,0.5657532449286058,12
+volumetric_cnn,per_label_youden,Right Posterior Communicating Artery,0.5888461336599864,14
+volumetric_cnn,per_label_youden,Basilar Tip,0.45931180162172264,17
+volumetric_cnn,per_label_youden,Other Posterior Circulation,0.5417389959338196,17
+volumetric_cnn,per_label_youden,Aneurysm Present,0.5600152494907482,277
