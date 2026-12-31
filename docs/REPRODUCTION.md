@@ -24,7 +24,7 @@ Expected cohort totals: 4,348 initial, 4,334 included, 14 excluded. Read endpoin
 
 ## 2. Prepare the historical environment
 
-The notebook `../notebooks/rsna-aneurysm-detection-acr-experiment.ipynb` was designed around Kaggle sessions and mounted datasets. Obtain authorized challenge data and the required historical inputs (see [Data access](DATA_ACCESS.md)). GPU training and inference were performed with a Tesla T4; CPU-only artifact inspection is independent of this. Use the notebook environment checks (Section 02) and record package versions and accelerator details. See `../requirements.txt` and `../reproducibility/environment.json` for dependency guidance and historical versions; these are not a complete environment lock.
+The historical notebook was designed around Kaggle sessions and mounted datasets. It is omitted from the v1.1.0 release tree because its archived copy contains record-linkable selectors. The instructions in this section describe the historical workflow for an authorized local copy. Obtain authorized challenge data and the required historical inputs (see [Data access](DATA_ACCESS.md)). GPU training and inference were performed with a Tesla T4; CPU-only artifact inspection is independent of this. Use the notebook environment checks (Section 02) and record package versions and accelerator details. See `../requirements.txt` and `../reproducibility/environment.json` for dependency guidance and historical versions; these are not a complete environment lock.
 
 Before executing any code, inspect Section 01 (cell index 3, zero-based). Replace placeholder mount paths with your actual authorized inputs, including `SPLIT_MANIFEST_PATH`; it is checked during setup. `DATASET_ROOT_OVERRIDE` may be set when the data are not found automatically. `STAGE`, `RUN_KIND` and `MODEL_ROLE` are historical run controls, not a single complete experiment configuration. Several settings are defined in later cells. Do not interpret the initial pilot defaults or `None` placeholders as the final experiment settings.
 
@@ -66,3 +66,7 @@ Expected outputs: 30 epoch rows, 10 selected-fold rows, six model–epoch aggreg
 ## 5. Remaining prerequisites and validation
 
 Exact inference requires the ten original selected checkpoint files and matching input/cache and cohort records. Recomputing threshold comparisons requires original calibration and held-out scores (or equivalent verified inference), reference labels and the frozen protocol. Individual prediction files, split manifests, cache packages and weights are not included. A hash is a fingerprint, not a replacement for an unavailable file. The separate MIRA audit is outside this package and requires authorized linkage metadata and original assignments. Any missing prerequisite must be reported rather than silently substituted.
+
+## Post hoc analyses (v1.1.0)
+
+See the [post hoc replay guide](POSTHOC_ANALYSIS.md) for the synthetic and authorized historical workflows. The original experiment and its nominal intervals remain documented above. Historical replay recomputes only analyses on saved predictions, with no model execution or refitting. For this release, verify the versioned manifest using `python scripts/posthoc/verify_manifest.py` in the release tree. The original manifest and its verifier apply to v1.0.0.

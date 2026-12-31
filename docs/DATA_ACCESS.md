@@ -11,7 +11,7 @@ Obtain access directly through the providers and comply with their applicable ag
 
 The analysis unit is the imaging series. The 14 reference labels consist of aneurysm presence and 13 anatomical locations. The historical partition policy used available observed identifiers with seed 42, a nominal 70/15/15 outer split and five development folds. The later MIRA linkage audit established that this policy did not ensure patient independence.
 
-The original training, calibration, testing and XAI inputs are from Kaggle. MIRA is a separate post hoc audit source; neither its linkage metadata nor its audit CSVs are distributed here.
+The original training, calibration, testing and XAI inputs are from Kaggle. MIRA is a separate post hoc audit source. The [v1.1.0 availability record](../results/posthoc/README.md) specifies the access decision for its linkage inputs and independently computed aggregates.
 
 ## Cohort sizes
 

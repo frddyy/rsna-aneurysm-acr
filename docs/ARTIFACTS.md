@@ -4,7 +4,7 @@ Paths below are relative to the repository root. This inventory describes the re
 
 | Path | Contents |
 |---|---|
-| `notebooks/rsna-aneurysm-detection-acr-experiment.ipynb` | Sanitized historical notebook; outputs cleared; path/publication adjustments |
+| Historical experiment notebook | Excluded from the v1.1.0 release tree after finding record-linkable selectors. |
 | `configs/test_protocol_lock.json` | Historical frozen test evaluation protocol |
 | `checkpoints/selected_checkpoints.json` | Metadata for ten selected checkpoints |
 | `reproducibility/split_lock.json` | Historical split record based on originally available identifiers |
@@ -32,7 +32,7 @@ Ten private checkpoint files (14.41 MiB total) passed size and SHA-256 verificat
 - Original SHA-256: `d94b1ae16920ed39195abd2f1efbb588f86c400a96138b0102ec41b8b9b0531b`
 - Sanitized SHA-256: `dfde351dabc4462815bb7463e3d98895f5f8aa640584b4cd5e4946f485ad21a1`
 
-The original is retained privately. The sanitized copy is not byte-identical to the original. The public copy preserves historical workflow structure but requires path and runtime configuration; it has not passed an independent end-to-end run. Two case-specific selectors are externalized into private environment variables; the historical notebook is retained privately.
+The original notebook is retained privately. Screening the previously sanitized copy found record-linkable selectors, so v1.1.0 omits that copy. The original v1.0.0 tag and history are preserved. The post hoc scripts run independently of the notebook.
 
 ## Training and XAI provenance
 

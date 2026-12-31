@@ -23,12 +23,11 @@ The initial cohort contained 4,348 imaging series; after quality control, 3,034 
 
 Positive differences indicate more false positives under ACR. Anatomical false positives count series–label decisions, not lesions. ACR did not reduce false positives in matched comparisons. This supports retaining a tuned global comparator, not a universal claim about adaptive thresholds.
 
-**Important limitation:** the separate post hoc RSNA MIRA linkage audit identified patient overlap across experimental partitions. Patient independence was not established. The nominal bootstrap intervals are series-level and do not adjust for patient clustering. Findings are exploratory internal comparisons, not independent clinical validation. The linkage audit artifacts are withheld from this package.
+**Important limitation:** the separate post hoc RSNA MIRA linkage audit identified patient overlap across experimental partitions. Patient independence was not established. The nominal bootstrap intervals are series-level and do not adjust for patient clustering. Findings are exploratory internal comparisons, not independent clinical validation. The historical linkage inputs are withheld. The post hoc workflow and output-availability decisions are described below.
 
 ## Repository layout
 
 ```text
-notebooks/         Sanitized historical experiment notebook
 configs/           Frozen test protocol
 checkpoints/       Selected checkpoint metadata (not model weights)
 reproducibility/   Cohort summaries, historical locks and source hashes
@@ -41,9 +40,13 @@ scripts/           Training-metric reconstruction and integrity utilities
 docs/              Reproduction, data access, artifacts and limitations
 ```
 
+## Post hoc analysis artifacts (v1.1.0)
+
+The original findings above are reproduced from the v1.0.0 release and use nominal uncertainty estimates. The supplementary workflow adds paired patient-clustered analysis and a restricted-subset evaluation without changing the original models or results. [Run the synthetic example or replay with authorized inputs](docs/POSTHOC_ANALYSIS.md). [See the access decision for Tables X and XI](results/posthoc/README.md).
+
 ## Getting started
 
-The aggregate CSV and JSON files can be inspected without a GPU or access to medical images. Start with `results/frozen/overall_operating_points.csv` and `results/frozen/paired_comparisons.csv`. The historical notebook is a staged Kaggle workflow, not a turnkey executable pipeline. Exact reproduction requires additional authorized inputs not distributed here.
+The aggregate CSV and JSON files can be inspected without a GPU or access to medical images. Start with `results/frozen/overall_operating_points.csv` and `results/frozen/paired_comparisons.csv`. The historical notebook is omitted from the v1.1.0 release tree because its archived copy contains record-linkable selectors. Exact reproduction requires additional authorized inputs not distributed here.
 
 - [Reproduction guide](docs/REPRODUCTION.md)
 - [Data access](docs/DATA_ACCESS.md)
